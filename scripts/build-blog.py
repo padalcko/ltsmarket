@@ -58,6 +58,15 @@ def page_posts(page):
     return list(reversed(list(enumerate(POSTS, 1))))[(page - 1) * PAGE_SIZE:page * PAGE_SIZE]
 
 
+def reading_text(entry):
+    rendered = entry.get('sections_html')
+    if isinstance(rendered, list):
+        sections = ' '.join(text for _, text in rendered)
+    else:
+        sections = ' '.join(h + ' ' + text for h, text in entry['sections'])
+    return entry['lead'] + ' ' + entry.get('intro_html', '') + ' ' + sections
+
+
 def prefix(lang):
     return '/' if lang == 'pl' else f'/{lang}/'
 
@@ -69,7 +78,8 @@ def image_tag(entry):
         return ''
     css = 'blog-article__image'
     loading = 'fetchpriority="high"'
-    return f'<img class="{css}" src="{escape(entry["image"], quote=True)}" alt="{escape(entry["image_alt"], quote=True)}" width="{entry["image_width"]}" height="{entry["image_height"]}" {loading} decoding="async">'
+    image = f'<img class="{css}" src="{escape(entry["image"], quote=True)}" alt="{escape(entry["image_alt"], quote=True)}" width="{entry["image_width"]}" height="{entry["image_height"]}" {loading} decoding="async">'
+    return f'<figure>{image}<figcaption class="blog-card__date">{escape(entry["image_caption"])}</figcaption></figure>' if entry.get('image_caption') else image
 
 def build(lang, article, page=1):
     d = {**DATA[lang], **(POSTS[article - 1][lang] if article else {})}
@@ -101,6 +111,8 @@ def build(lang, article, page=1):
     if article:
         head = head.replace('property="og:type" content="website"','property="og:type" content="article"')
     social_image = d.get('image') or d.get('social_image') if article else None
+    if article and d.get('gallery_html'):
+        head = head.replace('</head>', '<link rel="stylesheet" href="/css/lumos.css">\n</head>', 1)
     if article and d.get('no_social_image'):
         head = re.sub(r'^\s*<meta\s+[^>]*(?:property|name)="(?:og:image(?::[^\"]*)?|twitter:image(?::[^\"]*)?)"[^>]*>\s*', '\n', head, flags=re.M)
     if article and d.get('no_social_image'):
@@ -118,14 +130,16 @@ def build(lang, article, page=1):
         crumbs.append({'@type':'ListItem','position':3,'name':d['title'],'item':{'@id':DOMAIN+route(lang,article)}})
     schema = {'@context':'https://schema.org','@type':'BlogPosting' if article else 'Blog','@id':DOMAIN+route(lang,article)+'#'+('article' if article else 'blog'),'url':DOMAIN+route(lang,article),'name':d['title'] if article else d['blog'],'description':desc,'inLanguage':lang,'publisher':{'@type':'Organization','@id':DOMAIN+'/#organization','name':'LTS Market','url':DOMAIN+'/'}}
     if article:
+        if d.get('author_meta'):
+            head = head.replace('</head>', '<meta name="author" content="'+escape(d['author_meta'], quote=True)+'">\n</head>', 1)
         schema.update(headline=d['title'],mainEntityOfPage=DOMAIN+route(lang,article))
-        for key in ('articleSection', 'keywords', 'about'):
+        for key in ('articleSection', 'keywords', 'about', 'mentions'):
             if d.get(key): schema[key] = d[key]
         if not d.get('no_social_image'): schema['image']=DOMAIN+(social_image or '/assets/img/hero-lts-market.jpg')
         if d.get('modified'): schema['dateModified']=d['modified']
         if d.get('date'): schema['datePublished']=d['date']
         if d.get('author'):
-            schema['author']={'@type':'Person' if d.get('author_key') else 'Organization','name':d['author']}
+            schema['author']={'@type':d.get('author_type', 'Person' if d.get('author_key') else 'Organization'),'name':d.get('author_schema_name', d['author'])}
             if d.get('author_key'): schema['author']['@id']=AUTHOR_IDS[d['author_key']]
             if d.get('author_title'): schema['author']['jobTitle']=d['author_title']
             if d.get('author_url'): schema['author']['url']=d['author_url']
@@ -160,9 +174,23 @@ def build(lang, article, page=1):
             d['sections_html']=guide_sections
         toc='<nav class="blog-toc" aria-label="'+d['toc']+'"><h2>'+d['toc']+'</h2><ol>'+''.join(f'<li><a href="#section-{i}">{escape(h)}</a></li>' for i,(h,p) in enumerate(d['sections'],1))+'</ol></nav>'
         sections=''.join(f'<section aria-labelledby="section-{i}"><h2 id="section-{i}">{escape(h)}</h2>'+''.join('<p>'+p.format(prefix=prefix(lang))+'</p>' for p in text.split('\n'))+'</section>' for i,(h,text) in enumerate(d['sections'],1))
-        if d.get('sections_html'):
+        if isinstance(d.get('sections_html'), list):
+            rendered_sections=d['sections_html']
+            if len(rendered_sections) != len(d['sections']):
+                raise ValueError(f'Section count mismatch in {lang}: {d["title"]}')
+            for index, ((source_title, _), (rendered_title, body)) in enumerate(zip(d['sections'], rendered_sections), 1):
+                if source_title != rendered_title or not re.sub(r'<[^>]+>', '', body).strip():
+                    raise ValueError(f'Empty or mismatched section {index} in {lang}: {d["title"]}')
+            sections=''.join(f'<section aria-labelledby="section-{i}"><h2 id="section-{i}">{escape(title)}</h2>{body}</section>' for i,(title,body) in enumerate(rendered_sections,1))
+        elif d.get('sections_html'):
             sections=''.join(f'<section aria-labelledby="section-{i}"><h2 id="section-{i}">{escape(h)}</h2>{text}</section>' for i,(h,text) in enumerate(d['sections'],1))
-        cta='' if d.get("hide_cta") or d.get("single_cta") or d.get("clinic_guide") else f'<aside class="blog-cta"><h2>{d["cta"]}</h2><a class="button button--primary" href="{prefix(lang)}kontakt.html">{d["contact"]}</a></aside>'
+        if d.get('partner_html'):
+            sections += d['partner_html']
+        cta='' if d.get("hide_cta") or d.get("single_cta") or d.get("clinic_guide") or d.get("standard_cta") else f'<aside class="blog-cta"><h2>{d["cta"]}</h2><a class="button button--primary" href="{prefix(lang)}kontakt.html">{d["contact"]}</a></aside>'
+        if d.get('standard_cta'):
+            action=d['standard_cta']
+            buttons=''.join(f'<a class="button {"button--primary" if n==0 else "button--outline"}" href="{escape(item["url"],quote=True)}">{escape(item["label"])}</a>' for n,item in enumerate(action['buttons']))
+            cta=f'<aside class="blog-cta"><h2>{escape(action["title"])}</h2><p>{action["description"]}</p><div class="blog-cta__actions">{buttons}</div></aside>'
         if d.get('action_cta'):
             action=d['action_cta']
             cta=f'<aside class="blog-cta blog-cta--lumos" aria-labelledby="lumos-cta-title"><div><p class="blog-cta__eyebrow">LTS MARKET · LUMOS</p><h2 id="lumos-cta-title">{escape(action["title"])}</h2><p class="blog-cta__description">{escape(action["description"])}</p></div><div class="blog-cta__actions"><a class="button button--primary" href="{escape(action["form_url"],quote=True)}">{escape(action["form_label"])} <span aria-hidden="true">→</span></a><a class="button button--outline" href="tel:+48575254431">{escape(action["call_label"])}</a></div></aside>'
@@ -176,27 +204,31 @@ def build(lang, article, page=1):
             cta=f'<aside class="blog-cta guide-cta"><h2>{escape(labels[0])}</h2><p>{escape(labels[1])}</p><div class="guide-button-row"><a class="button button--primary" href="{prefix(lang)}kontakt.html">{escape(labels[2])}</a><a class="button button--outline" href="{prefix(lang)}nowe.html">{escape(labels[3])}</a><a class="button button--outline" href="{prefix(lang)}leasing.html">{escape(labels[4])}</a></div></aside>'
         date_html = f'<time datetime="{escape(d["date"], quote=True)}">{".".join(reversed(d["date"].split("-")))}</time> · ' if d.get('date') else ''
         title_html = f' — {escape(d["author_title"])}' if d.get('author_title') else ''
-        byline = f'<p class="blog-card__date">{date_html}{escape(d["author"])}{title_html}</p>' if d.get('author') else ''
+        byline = f'<p class="blog-card__date">{date_html}{escape(d.get("author_display", d["author"]))}{title_html}</p>' if d.get('author') else ''
         intro = f'<div class="blog-prose">{d["intro_html"]}</div>' if d.get('intro_html') else ''
-        main=f'<article class="blog-article"><header class="blog-heading"><p class="section-label">{d["blog"]}</p><h1>{escape(d["title"])}</h1>{byline}<p class="blog-lead">{d["lead"]}</p>{intro}</header>{image_tag(d)}{toc}<div class="blog-prose">{sections}</div>{cta}<a class="blog-back" href="{route(lang)}">← {d["back"]}</a></article>'
+        article_class='blog-article blog-article--partner' if d.get('partner_html') else 'blog-article'
+        main=f'<article class="{article_class}"><header class="blog-heading"><p class="section-label">{d["blog"]}</p><h1>{escape(d["title"])}</h1>{byline}<p class="blog-lead">{d["lead"]}</p>{intro}</header>{"" if d.get("gallery_html") else image_tag(d)}{d.get("gallery_html", "")}{toc}<div class="blog-prose">{sections}</div>{cta}<a class="blog-back" href="{route(lang)}">← {d["back"]}</a></article>'
     else:
         cards = []
         for i, post in page_posts(page):
             entry = post[lang]
-            words = len(re.sub(r'<[^>]+>', ' ', entry['lead'] + ' ' + entry.get('intro_html', '') + ' ' + ' '.join(h+' '+text for h,text in entry['sections'])).split())
+            words = len(re.sub(r'<[^>]+>', ' ', reading_text(entry)).split())
             if entry.get('clinic_guide'):
                 words = len((ROOT / 'content/clinic-guide' / f'{lang}.txt').read_text().split())
             reading = LABELS[lang]['minutes'].format(n=max(1, math.ceil(words / 200)))
             category = entry.get('category', d['blog'])
             date = f'<time class="blog-card__date" datetime="{escape(entry["date"], quote=True)}">{escape(entry["date"])}</time>' if entry.get('date') else ''
+            card_author = f'<span class="blog-card__date">{escape(entry["card_author"])}</span>' if entry.get('card_author') else ''
             card_style = ' style="display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden"' if entry.get('card_clamp') else ''
-            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{escape(category)}</span>{date}</div><h2{card_style}><a href="{route(lang,i)}">{escape(entry.get("card_title", entry["title"]))}</a></h2><p class="blog-card__description">{escape(entry.get("card_description", entry["description"]))}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{route(lang,i)}" aria-label="{escape(d["read"]+": "+entry.get("card_title", entry["title"]), quote=True)}">{d["read"]} <span aria-hidden="true">→</span></a></footer></article>')
+            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{escape(category)}</span>{date}{card_author}</div><h2{card_style}><a href="{route(lang,i)}">{escape(entry.get("card_title", entry["title"]))}</a></h2><p class="blog-card__description">{escape(entry.get("card_description", entry["description"]))}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{route(lang,i)}" aria-label="{escape(d["read"]+": "+entry.get("card_title", entry["title"]), quote=True)}">{d["read"]} <span aria-hidden="true">→</span></a></footer></article>')
         pagination = ''
         if PAGE_COUNT > 1:
             links = ''.join(f'<a href="{listing_route(lang,n)}" aria-label="{LABELS[lang]["page"]} {n}"'+(' aria-current="page"' if n == page else '')+f'>{n}</a>' for n in range(1, PAGE_COUNT + 1))
             pagination = f'<nav class="blog-pagination" aria-label="{LABELS[lang]["pages"]}">{links}</nav>'
         main=f'<header class="blog-heading blog-heading--listing"><p class="section-label">LTS Market</p><h1>{d["blog"]}</h1><p class="blog-lead">{d["intro"]}</p></header><div class="blog-grid">'+''.join(cards)+'</div>'+pagination
     output=head+'  <body>'+before+'<main id="main-content" class="blog-main'+(' blog-main--listing' if not article else '')+'"><div class="container">'+breadcrumb+main+'</div></main>'+after
+    if article and d.get('gallery_html'):
+        output=output.replace('</body>', '<script src="/js/lumos-gallery.js" defer></script></body>')
     if article and d.get('clinic_guide'):
         output=output.replace('</body>','<script src="/js/clinic-guide.js" defer></script></body>')
     output=output.replace('<p class="blog-lead"></p>', '')
@@ -234,17 +266,18 @@ if not args.article_only:
         cards = []
         for index, post in latest:
             entry = post[lang]
-            words = len(re.sub(r'<[^>]+>', ' ', entry['lead'] + ' ' + entry.get('intro_html', '') + ' ' + ' '.join(h + ' ' + body for h, body in entry['sections'])).split())
+            words = len(re.sub(r'<[^>]+>', ' ', reading_text(entry)).split())
             if entry.get('clinic_guide'):
                 words = len((ROOT / 'content/clinic-guide' / f'{lang}.txt').read_text().split())
             reading = LABELS[lang]['minutes'].format(n=max(1, math.ceil(words / 200)))
             title = escape(entry.get('card_title', entry['title']))
             url = route(lang, index + 1)
             date = escape(entry['date'], quote=True)
+            card_author = f'<span class="blog-card__date">{escape(entry["card_author"])}</span>' if entry.get('card_author') else ''
             category = escape(DATA[lang]['blog'])
             description = escape(entry.get('card_description', entry['description']))
             read = DATA[lang]['read']
-            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{date}">{date}</time></div><h3><a href="{url}">{title}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + entry.get("card_title", entry["title"]), quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
+            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{date}">{date}</time>{card_author}</div><h3><a href="{url}">{title}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + entry.get("card_title", entry["title"]), quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
         pattern = r'(<section class="home-info-section home-blog home-blog--light" id="latest-articles">.*?<div class="blog-grid">).*?(</div><div class="section-action">)'
         updated, count = re.subn(pattern, lambda match: match[1] + ''.join(cards) + match[2], source, count=1, flags=re.S)
         if count != 1:

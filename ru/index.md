@@ -222,6 +222,12 @@ LTS Market
 
 ## Последние статьи
 
+Блог LTS Market2026-12-01Команда LTS Market
+
+### [VELORA Studio выбирает LUMOS](https://ltsmarket.pl/ru/blog/velora-studio-vrotslav-lazer-lumos/)
+
+Поздравляем команду VELORA Studio из Вроцлава с приобретением лазера LUMOS. Современные технологии, опыт и общие ценности.
+
 Блог LTS Market2026-11-26
 
 ### [Как открыть кабинет аппаратной косметологии в Польше в 2027 году?](https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/)
@@ -239,12 +245,6 @@ LTS Market
 ### [Быстрая и комфортная лазерная эпиляция: мощность, размер рабочего пятна, оптика и системы охлаждения](https://ltsmarket.pl/ru/blog/moshchnost-lazera-optika-fac-okhlazhdenie/)
 
 Всегда ли более мощный лазер обеспечивает лучшую эпиляцию? Разбираем мощность, размер рабочего пятна, оптику FAC и системы охлаждения.
-
-Блог LTS Market2026-11-25
-
-### [Комбинированные технологии в косметологии: лазерная эпиляция, фотоомоложение и индивидуальные программы процедур](https://ltsmarket.pl/ru/blog/lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury/)
-
-Как объединить различные косметологические технологии в одном кабинете? Рассматриваем лазерную эпиляцию, IPL, BBL, фракционные методы и RF.
 
 ## Часто задаваемые вопросы
 

@@ -222,6 +222,12 @@ Gabinet wyposażony w laser Lumos
 
 ## Najnowsze artykuły
 
+Blog LTS Market2026-12-01Zespół LTS Market
+
+### [VELORA Studio wybiera LUMOS](https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/)
+
+Gratulujemy zespołowi VELORA Studio z Wrocławia zakupu lasera LUMOS. Nowoczesna technologia, doświadczenie i wspólne wartości.
+
 Blog LTS Market2026-11-26
 
 ### [Jak otworzyć gabinet kosmetologiczny w Polsce w 2027 roku? Kompletny poradnik](https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/)
@@ -239,12 +245,6 @@ Blog LTS Market2026-11-25
 ### [Szybka i komfortowa epilacja laserowa: moc, wielkość plamki, optyka i systemy chłodzenia](https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodzenie-epilacja/)
 
 Czy mocniejszy laser zawsze oznacza szybszą i skuteczniejszą epilację? Wyjaśniamy znaczenie mocy, wielkości plamki zabiegowej, optyki FAC i chłodzenia.
-
-Blog LTS Market2026-11-25
-
-### [Technologie łączone w kosmetologii: epilacja laserowa, fotoodmładzanie i indywidualne programy zabiegowe](https://ltsmarket.pl/blog/epilacja-laserowa-ipl-bbl-zabiegi-laczone/)
-
-Jak połączyć różne technologie kosmetologiczne w jednej ofercie gabinetu? Wyjaśniamy różnice między laserami, IPL, BBL, metodami frakcyjnymi i RF.
 
 ## Najczęściej zadawane pytania
 

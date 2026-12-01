@@ -222,6 +222,12 @@ Treatment room with a Lumos laser
 
 ## Latest articles
 
+LTS Market Blog2026-12-01LTS Market Team
+
+### [VELORA Studio chooses LUMOS](https://ltsmarket.pl/en/blog/velora-studio-wroclaw-chooses-lumos/)
+
+Congratulations to VELORA Studio in Wrocław on their new LUMOS diode laser. Advanced technology, professional expertise and shared values.
+
 LTS Market Blog2026-11-26
 
 ### [How to Open an Aesthetic Beauty Business in Poland in 2027](https://ltsmarket.pl/en/blog/how-to-open-a-beauty-clinic-in-poland/)
@@ -239,12 +245,6 @@ LTS Market Blog2026-11-25
 ### [Fast and comfortable laser hair removal: power, spot size, optics and cooling systems](https://ltsmarket.pl/en/blog/laser-power-fac-optics-cooling/)
 
 Does higher laser power always mean better hair removal? Explore optical power, spot size, FAC technology and cooling systems.
-
-LTS Market Blog2026-11-25
-
-### [Combined aesthetic technologies: laser hair removal, photorejuvenation and personalised treatment programmes](https://ltsmarket.pl/en/blog/laser-hair-removal-ipl-bbl-combined-treatments/)
-
-How can different aesthetic technologies complement each other? Explore laser hair removal, IPL, BBL, fractional treatments and radiofrequency.
 
 ## Frequently asked questions
 
