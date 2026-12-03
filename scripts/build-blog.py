@@ -1,4 +1,5 @@
 """Build the three static blog editions from blog-posts.json and existing site chrome."""
+from datetime import date
 from pathlib import Path
 from site_content import link_service_names
 from clinic_guide import article as clinic_article, L as CLINIC_LABELS
@@ -276,14 +277,13 @@ if not args.article_only:
             if entry.get('clinic_guide'):
                 words = len((ROOT / 'content/clinic-guide' / f'{lang}.txt').read_text().split())
             reading = LABELS[lang]['minutes'].format(n=max(1, math.ceil(words / 200)))
-            title = escape(entry.get('card_title', entry['title']))
+            title = entry.get('home_card_title', entry.get('card_title', entry['title']))
             url = route(lang, index + 1)
-            date = escape(entry['date'], quote=True)
-            card_author = f'<span class="blog-card__date">{escape(entry["card_author"])}</span>' if entry.get('card_author') else ''
+            published = date.fromisoformat(entry['date'])
             category = escape(DATA[lang]['blog'])
             description = escape(entry.get('card_description', entry['description']))
             read = DATA[lang]['read']
-            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{date}">{date}</time>{card_author}</div><h3><a href="{url}">{title}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + entry.get("card_title", entry["title"]), quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
+            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{published.isoformat()}">{published:%d.%m.%Y}</time></div><h3><a href="{url}">{escape(title)}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + title, quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
         pattern = r'(<section class="home-info-section home-blog home-blog--light" id="latest-articles">.*?<div class="blog-grid">).*?(</div><div class="section-action">)'
         updated, count = re.subn(pattern, lambda match: match[1] + ''.join(cards) + match[2], source, count=1, flags=re.S)
         if count != 1:

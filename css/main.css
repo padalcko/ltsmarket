@@ -2717,15 +2717,19 @@ html[lang="ru"] .home-page > .hero .hero__title {
 .home-page .home-clients__controls button:focus-visible { outline: 2px solid var(--color-blue); outline-offset: 2px; }
 
 /* Blog, FAQ, and form. */
-.home-page .home-blog .blog-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
-.home-page .home-blog .blog-card { display: flex; flex-direction: column; min-width: 0; padding: 22px; border: 1px solid var(--color-border); border-top: 3px solid var(--color-blue); background: var(--color-white); }
-.home-page .home-blog .blog-card h3 { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; overflow: hidden; margin: 12px 0; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.4; }
-.home-page .home-blog .blog-card__description { margin-bottom: 16px; color: var(--color-text-soft); font-size: 15px; line-height: 1.55; }
-.home-page .home-blog .blog-card__date,
-.home-page .home-blog .blog-card__reading { color: var(--color-text-soft); font-size: 12px; }
-.home-page .home-blog .blog-card__category,
-.home-page .home-blog .blog-card__link { color: var(--color-blue); }
-.home-page .home-blog .blog-card__footer { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--color-border); }
+.home-page #latest-articles .blog-grid { display: grid; grid-template-columns: minmax(0, 1fr); grid-auto-rows: 1fr; gap: 16px; }
+.home-page #latest-articles .blog-card { display: flex; flex-direction: column; container-type: inline-size; min-width: 0; padding: 22px; border: 1px solid var(--color-border); border-top: 3px solid var(--color-blue); background: var(--color-white); }
+.home-page #latest-articles .blog-card__meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; line-height: 1.5; }
+.home-page #latest-articles .blog-card__date { flex-shrink: 0; white-space: nowrap; }
+.home-page #latest-articles .blog-card h3 { min-block-size: 3lh; margin: 12px 0; font-size: clamp(.875rem, 7.1cqi, 1.3125rem); line-height: 1.4; text-wrap: balance; hyphens: auto; }
+.home-page #latest-articles .blog-card__description { margin: 0 0 16px; color: var(--color-text-soft); font-size: 15px; line-height: 1.55; }
+.home-page #latest-articles .blog-card__date,
+.home-page #latest-articles .blog-card__reading { color: var(--color-text-soft); }
+.home-page #latest-articles .blog-card__reading { font-size: 12px; }
+.home-page #latest-articles .blog-card__category,
+.home-page #latest-articles .blog-card__link { color: var(--color-blue); overflow-wrap: anywhere; }
+.home-page #latest-articles .blog-card__link { text-align: right; }
+.home-page #latest-articles .blog-card__footer { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: auto; padding-top: 14px; border-top: 1px solid var(--color-border); }
 .home-page .home-faq .alpha-faq { max-width: 960px; }
 .home-page .home-faq details { padding: 18px 0; border-bottom: var(--dark-card-border); }
 .home-page .home-faq summary { position: relative; padding-right: 32px; cursor: pointer; font-size: 17px; font-weight: 700; line-height: 1.5; }
@@ -2744,12 +2748,12 @@ html[lang="ru"] .home-page > .hero .hero__title {
 @media (min-width: 640px) {
     .home-page .home-leasing__grid,
     .home-page .home-info-grid,
-    .home-page .home-blog .blog-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .home-page #latest-articles .blog-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
     .home-page .home-clients__slide { flex-basis: calc((100% - 16px) / 2); }
 }
 @media (min-width: 1024px) {
     .home-page .home-leasing__grid,
-    .home-page .home-blog .blog-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
+    .home-page #latest-articles .blog-grid { grid-template-columns: repeat(4,minmax(0,1fr)); }
     .home-page .home-info-grid { grid-template-columns: repeat(3,minmax(0,1fr)); }
     .home-page .home-clients__slide { flex-basis: calc((100% - 48px) / 4); }
     .home-page .product-grid--dark .product-card h3 { min-height: 2.6em; }
