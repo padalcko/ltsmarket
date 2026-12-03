@@ -23,6 +23,7 @@
 .blog-cta { padding: clamp(24px, 4vw, 40px); background: var(--color-bg); color: var(--color-white); margin: 48px 0 28px; }
 .blog-cta h2 { margin-bottom: 24px; font-size: 28px; line-height: 1.3; }
 .blog-cta .button, .blog-card .button { white-space: normal; text-align: center; }
+.blog-cta__actions { display: flex; flex-wrap: wrap; gap: 12px; }
 /* Compact editorial cards using the site's light surfaces and blue accents. */
 .blog-main--listing { background: var(--color-white); color: var(--color-text); }
 .blog-main--listing .blog-breadcrumb { color: var(--color-text-soft); }
@@ -67,7 +68,7 @@
 .blog-cta--lumos .blog-cta__eyebrow { color:#70baff; font-size:11px; font-weight:700; letter-spacing:.14em; margin:0 0 10px; }
 .blog-cta--lumos h2 { font-size:clamp(23px,3vw,30px); margin:0 0 10px; }
 .blog-cta--lumos .blog-cta__description { color:#c7d7e5; font-size:16px; line-height:1.6; margin:0; }
-.blog-cta--lumos .blog-cta__actions { display:flex; flex-wrap:wrap; gap:12px; margin-top:22px; }
+.blog-cta--lumos .blog-cta__actions { margin-top:22px; }
 .blog-cta--lumos .button { min-height:48px; gap:14px; flex:1 1 190px; }
 .blog-cta--lumos .button--primary { background:#0875d1; border-color:#0875d1; color:#fff; }
 .blog-cta--lumos .button--primary:hover { background:#0965b1; }

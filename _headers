@@ -46,6 +46,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
+/blog/lasery-do-redukcji-blizn/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
 /blog/lasery-wielofalowe-do-epilacji/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -150,6 +155,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/en/blog/laser-power-fac-optics-cooling/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
+/en/blog/lasers-for-scar-treatment/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/en/blog/lasers-for-scar-treatment/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
 /en/blog/lumos-modern-diode-laser-for-salons/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -345,6 +355,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/ru/blog/lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
+/ru/blog/lazery-dlya-korrektsii-rubtsov/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/ru/blog/lazery-dlya-korrektsii-rubtsov/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
 /ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/index.md
   Content-Type: text/markdown; charset=utf-8

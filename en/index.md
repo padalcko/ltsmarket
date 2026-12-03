@@ -222,6 +222,12 @@ Treatment room with a Lumos laser
 
 ## Latest articles
 
+LTS Market Blog2026-12-03
+
+### [Lasers for Scar Treatment: Technologies, Devices and Equipment Selection](https://ltsmarket.pl/en/blog/lasers-for-scar-treatment/)
+
+Different scars require different laser technologies. Explore professional devices, their capabilities and the practical considerations behind purchasing laser equipment.
+
 LTS Market Blog2026-12-01LTS Market Team
 
 ### [VELORA Studio chooses LUMOS](https://ltsmarket.pl/en/blog/velora-studio-wroclaw-chooses-lumos/)
@@ -239,12 +245,6 @@ LTS Market Blog2026-11-26
 ### [How to Buy a Used Hair Removal Laser Without Getting Scammed: Shot Counters, Counterfeits and Hidden Faults](https://ltsmarket.pl/en/blog/how-to-buy-a-used-hair-removal-laser-safely/)
 
 Learn how to check a used hair removal laser before buying. Shot counters, counterfeit devices, hidden faults, professional inspection and warranty.
-
-LTS Market Blog2026-11-25
-
-### [Fast and comfortable laser hair removal: power, spot size, optics and cooling systems](https://ltsmarket.pl/en/blog/laser-power-fac-optics-cooling/)
-
-Does higher laser power always mean better hair removal? Explore optical power, spot size, FAC technology and cooling systems.
 
 ## Frequently asked questions
 

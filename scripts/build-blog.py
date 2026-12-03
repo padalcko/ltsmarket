@@ -147,8 +147,10 @@ def build(lang, article, page=1):
         schema['blogPost']=[{'@type':'BlogPosting','headline':post[lang]['title'],'url':DOMAIN+route(lang,i)} for i,post in page_posts(page)]
         schema.update({'@id': DOMAIN+listing_route(lang,page)+'#blog', 'url': DOMAIN+listing_route(lang,page)})
     schemas=[schema,{'@context':'https://schema.org','@type':'BreadcrumbList','itemListElement':crumbs}]
+    faq_pairs = d.get('faq_schema', [])
     if article and d.get('clinic_guide'):
         _,_,_,faq_pairs=clinic_article(lang)
+    if faq_pairs:
         schemas.append({'@context':'https://schema.org','@type':'FAQPage','mainEntity':[{'@type':'Question','name':q,'acceptedAnswer':{'@type':'Answer','text':a}} for q,a in faq_pairs]})
     structured = '\n'.join('<script type="application/ld+json">'+json.dumps(s,ensure_ascii=False)+'</script>' for s in schemas)
     head = re.sub(r'<script type="application/ld\+json">.*?</script>',lambda m:structured,head,flags=re.S)
@@ -189,8 +191,10 @@ def build(lang, article, page=1):
         cta='' if d.get("hide_cta") or d.get("single_cta") or d.get("clinic_guide") or d.get("standard_cta") else f'<aside class="blog-cta"><h2>{d["cta"]}</h2><a class="button button--primary" href="{prefix(lang)}kontakt.html">{d["contact"]}</a></aside>'
         if d.get('standard_cta'):
             action=d['standard_cta']
-            buttons=''.join(f'<a class="button {"button--primary" if n==0 else "button--outline"}" href="{escape(item["url"],quote=True)}">{escape(item["label"])}</a>' for n,item in enumerate(action['buttons']))
-            cta=f'<aside class="blog-cta"><h2>{escape(action["title"])}</h2><p>{action["description"]}</p><div class="blog-cta__actions">{buttons}</div></aside>'
+            include = ' data-ai-include="true"' if action.get('include_links_in_markdown') else ''
+            buttons=''.join(f'<a class="button {"button--primary" if n==0 else "button--outline"}"{include} href="{escape(item["url"],quote=True)}">{escape(item["label"])}</a>' for n,item in enumerate(action['buttons']))
+            price = f'<p>{escape(action["price"])}</p>' if action.get('price') else ''
+            cta=f'<aside class="blog-cta"><h2>{escape(action["title"])}</h2><p>{action["description"]}</p>{price}<div class="blog-cta__actions">{buttons}</div></aside>'
         if d.get('action_cta'):
             action=d['action_cta']
             cta=f'<aside class="blog-cta blog-cta--lumos" aria-labelledby="lumos-cta-title"><div><p class="blog-cta__eyebrow">LTS MARKET · LUMOS</p><h2 id="lumos-cta-title">{escape(action["title"])}</h2><p class="blog-cta__description">{escape(action["description"])}</p></div><div class="blog-cta__actions"><a class="button button--primary" href="{escape(action["form_url"],quote=True)}">{escape(action["form_label"])} <span aria-hidden="true">→</span></a><a class="button button--outline" href="tel:+48575254431">{escape(action["call_label"])}</a></div></aside>'
@@ -205,6 +209,8 @@ def build(lang, article, page=1):
         date_html = f'<time datetime="{escape(d["date"], quote=True)}">{".".join(reversed(d["date"].split("-")))}</time> · ' if d.get('date') else ''
         title_html = f' — {escape(d["author_title"])}' if d.get('author_title') else ''
         byline = f'<p class="blog-card__date">{date_html}{escape(d.get("author_display", d["author"]))}{title_html}</p>' if d.get('author') else ''
+        if d.get('date_display'):
+            byline = f'<p class="blog-card__date">{escape(d["author"])} | <time datetime="{escape(d["date"], quote=True)}">{escape(d["date_display"])}</time></p>'
         intro = f'<div class="blog-prose">{d["intro_html"]}</div>' if d.get('intro_html') else ''
         article_class='blog-article blog-article--partner' if d.get('partner_html') else 'blog-article'
         main=f'<article class="{article_class}"><header class="blog-heading"><p class="section-label">{d["blog"]}</p><h1>{escape(d["title"])}</h1>{byline}<p class="blog-lead">{d["lead"]}</p>{intro}</header>{"" if d.get("gallery_html") else image_tag(d)}{d.get("gallery_html", "")}{toc}<div class="blog-prose">{sections}</div>{cta}<a class="blog-back" href="{route(lang)}">← {d["back"]}</a></article>'

@@ -222,6 +222,12 @@ Gabinet wyposażony w laser Lumos
 
 ## Najnowsze artykuły
 
+Blog LTS Market2026-12-03
+
+### [Lasery do redukcji blizn. Technologie, urządzenia i wybór sprzętu do kliniki](https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/)
+
+Nie każdy laser nadaje się do pracy z każdym rodzajem blizny. Porównujemy technologie, profesjonalne urządzenia oraz koszty i ryzyko związane z zakupem sprzętu.
+
 Blog LTS Market2026-12-01Zespół LTS Market
 
 ### [VELORA Studio wybiera LUMOS](https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/)
@@ -239,12 +245,6 @@ Blog LTS Market2026-11-26
 ### [Jak kupić używany laser do depilacji i nie dać się oszukać? Liczniki impulsów, podróbki i ukryte usterki](https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-depilacji-bez-ryzyka/)
 
 Jak sprawdzić używany laser do depilacji przed zakupem? Licznik impulsów, podróbki, ukryte usterki, diagnostyka i gwarancja LTS Market.
-
-Blog LTS Market2026-11-25
-
-### [Szybka i komfortowa epilacja laserowa: moc, wielkość plamki, optyka i systemy chłodzenia](https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodzenie-epilacja/)
-
-Czy mocniejszy laser zawsze oznacza szybszą i skuteczniejszą epilację? Wyjaśniamy znaczenie mocy, wielkości plamki zabiegowej, optyki FAC i chłodzenia.
 
 ## Najczęściej zadawane pytania
 
