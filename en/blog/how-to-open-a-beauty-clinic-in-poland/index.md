@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmeto
 
 LTS Market Blog
 
-26.11.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
+26.11.2026 · Sofiia Shcherbakova — Client Manager
 
 Starting an aesthetic beauty business in Poland requires a business plan, business registration, suitable premises, compliance with hygiene requirements and equipment appropriate for the intended treatments.
 

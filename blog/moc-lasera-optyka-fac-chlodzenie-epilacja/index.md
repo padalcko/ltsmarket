@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/laser-power-fac-op
 
 Blog LTS Market
 
-25.11.2026 · Dmytro Zaitsev — CEO, założyciel i główny specjalista techniczny
+25.11.2026 · Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
 
 *Przyszłość epilacji laserowej: technologie, skuteczność i bezpieczeństwo. Część 4.*
 

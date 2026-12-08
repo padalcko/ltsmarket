@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/laser-hair-removal
 
 Blog LTS Market
 
-Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
+18.09.2026 · Sofiia Shcherbakova — Menedżer ds. obsługi klienta
 
 Jesień nie musi oznaczać wielkiego otwarcia i głośnej promocji. Może być spokojnym początkiem: czasem na przygotowanie gabinetu, poznanie urządzenia i rozmowy z pierwszymi klientami. Jeśli planujesz biznes związany z depilacją laserową w Polsce, zacznij od dobrego planu, a dopiero potem od konkretnego modelu lasera.
 

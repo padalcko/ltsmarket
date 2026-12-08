@@ -28,13 +28,9 @@ Dla LTS Market każda sprzedaż urządzenia to coś więcej niż transakcja hand
 
 ![Gabinet depilacji laserowej VELORA z urządzeniem LUMOS](https://ltsmarket.pl/assets/img/blog/velora-studio-lumos.webp)
 
-
 ![Wnętrze gabinetu zabiegowego VELORA Studio](https://ltsmarket.pl/assets/img/blog/velora-studio-treatment-room.webp)
 
-
 ![Poczekalnia VELORA Studio we Wrocławiu](https://ltsmarket.pl/assets/img/blog/velora-studio-reception.webp)
-
-
 
 ## VELORA Studio. Filozofia, która jest nam bliska
 

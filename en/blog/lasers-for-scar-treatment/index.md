@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/), 
 
 LTS Market Blog
 
-LTS Market Editorial Team | 3 December 2026
+Oleksandr Padalko | 3 December 2026
 
 A scar is the record of a healing process. Its structure, colour, elasticity and depth reflect both the original injury and the way the body repaired the damaged tissue.
 

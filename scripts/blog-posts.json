@@ -78,8 +78,14 @@
           ]
         ],
         "category": "Biznes i depilacja laserowa",
-        "author_key": "oleksandr",
-        "modified": "2026-11-26"
+        "author_key": "sofiia",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "blog/depilacja-laserowa-jako-biznes/index.html"
+        }
       },
       "en": {
         "slug": "laser-hair-removal-business",
@@ -132,8 +138,14 @@
           ]
         ],
         "category": "Business and laser hair removal",
-        "author_key": "oleksandr",
-        "modified": "2026-11-26"
+        "author_key": "sofiia",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "en/blog/laser-hair-removal-business/index.html"
+        }
       },
       "ru": {
         "slug": "lazernaya-epilyaciya-kak-biznes",
@@ -186,8 +198,14 @@
           ]
         ],
         "category": "Бизнес и лазерная эпиляция",
-        "author_key": "oleksandr",
-        "modified": "2026-11-26"
+        "author_key": "sofiia",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "ru/blog/lazernaya-epilyaciya-kak-biznes/index.html"
+        }
       }
     },
     {
@@ -238,8 +256,14 @@
         "image_width": 1080,
         "image_height": 1080,
         "category": "Technologie kosmetologiczne",
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "blog/modelowanie-sylwetki-kawitacja-rf/index.html"
+        }
       },
       "en": {
         "slug": "body-contouring-cavitation-rf",
@@ -288,8 +312,14 @@
         "image_width": 1080,
         "image_height": 1080,
         "category": "Beauty technologies",
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "en/blog/body-contouring-cavitation-rf/index.html"
+        }
       },
       "ru": {
         "slug": "modelirovanie-figury-kavitaciya-rf",
@@ -338,8 +368,14 @@
         "image_width": 1080,
         "image_height": 1080,
         "category": "Косметологические технологии",
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "8161f555ce945c2f4e0dbd72266cdbb61238e147",
+          "path": "ru/blog/modelirovanie-figury-kavitaciya-rf/index.html"
+        }
       }
     },
     {
@@ -382,8 +418,14 @@
         "image": "/assets/img/blog/ndyg-tatoo-article-clean.jpg",
         "image_width": 1672,
         "image_height": 941,
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "blog/bezpieczne-usuwanie-tatuazu-laser-nd-yag/index.html"
+        }
       },
       "en": {
         "slug": "safe-tattoo-removal-nd-yag-laser",
@@ -424,8 +466,14 @@
         "image": "/assets/img/blog/ndyg-tatoo-article-clean.jpg",
         "image_width": 1672,
         "image_height": 941,
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "en/blog/safe-tattoo-removal-nd-yag-laser/index.html"
+        }
       },
       "ru": {
         "slug": "bezopasnoe-udalenie-tatu-lazer-nd-yag",
@@ -466,8 +514,14 @@
         "image": "/assets/img/blog/ndyg-tatoo-article-clean.jpg",
         "image_width": 1672,
         "image_height": 941,
-        "author_key": "dmytro",
-        "modified": "2026-11-26"
+        "author_key": "oleksandr",
+        "modified": "2026-11-26",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "ru/blog/bezopasnoe-udalenie-tatu-lazer-nd-yag/index.html"
+        }
       }
     },
     {
@@ -558,7 +612,13 @@
           "form_url": "/nowe/lumos/#contact-form",
           "call_label": "Zadzwoń"
         },
-        "author_key": "sofiia"
+        "author_key": "oleksandr",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "blog/lumos-nowoczesny-laser-diodowy-dla-salonu/index.html"
+        }
       },
       "en": {
         "slug": "lumos-modern-diode-laser-for-salons",
@@ -647,7 +707,13 @@
           "form_url": "/en/new/lumos/#contact-form",
           "call_label": "Call us"
         },
-        "author_key": "sofiia"
+        "author_key": "oleksandr",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "en/blog/lumos-modern-diode-laser-for-salons/index.html"
+        }
       },
       "ru": {
         "slug": "lumos-sovremennyy-diodnyy-lazer-dlya-salona",
@@ -736,7 +802,13 @@
           "form_url": "/ru/novye/lumos/#contact-form",
           "call_label": "Позвонить"
         },
-        "author_key": "sofiia"
+        "author_key": "oleksandr",
+        "date": "2026-09-18",
+        "publication_date_source": {
+          "type": "git-first-added",
+          "commit": "2eb5c4d6087d109fb357353bedd0b5c3feffc715",
+          "path": "ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/index.html"
+        }
       }
     },
     {
@@ -785,7 +857,7 @@
         "date": "2026-11-17",
         "hide_cta": true,
         "regional_hreflang": true,
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "ru": {
@@ -833,7 +905,7 @@
         "date": "2026-11-17",
         "hide_cta": true,
         "regional_hreflang": true,
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "en": {
@@ -881,7 +953,7 @@
         "date": "2026-11-17",
         "hide_cta": true,
         "regional_hreflang": true,
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       }
     },
@@ -929,7 +1001,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-19",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "ru": {
@@ -975,7 +1047,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-19",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "en": {
@@ -1021,7 +1093,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-19",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       }
     },
@@ -1071,7 +1143,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-20",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "ru": {
@@ -1119,7 +1191,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-20",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       },
       "en": {
@@ -1167,7 +1239,7 @@
         "sections_html": true,
         "hide_cta": true,
         "date": "2026-11-20",
-        "author_key": "dmytro",
+        "author_key": "oleksandr",
         "modified": "2026-11-26"
       }
     },
@@ -1501,7 +1573,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/multi-wavelength/pl/selective-photothermolysis.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "mnogovolnovye-lazery-dlya-epilyatsii",
@@ -1582,7 +1654,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/multi-wavelength/ru/selective-photothermolysis.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "multi-wavelength-laser-hair-removal",
@@ -1663,7 +1735,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/multi-wavelength/en/selective-photothermolysis.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       }
     },
     {
@@ -1754,7 +1826,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/ai-hair-removal/pl/phototype-vs-melanin.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "iskusstvennyy-intellekt-v-lazernoy-epilyatsii",
@@ -1843,7 +1915,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/ai-hair-removal/ru/phototype-vs-melanin.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "artificial-intelligence-in-laser-hair-removal",
@@ -1932,7 +2004,7 @@
         "date": "2026-11-24",
         "modified": "2026-11-26",
         "social_image": "/assets/img/blog/ai-hair-removal/en/phototype-vs-melanin.svg",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       }
     },
     {
@@ -2010,7 +2082,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury",
@@ -2086,7 +2158,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "laser-hair-removal-ipl-bbl-combined-treatments",
@@ -2162,7 +2234,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       }
     },
     {
@@ -2244,7 +2316,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "moshchnost-lazera-optika-fac-okhlazhdenie",
@@ -2324,7 +2396,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "laser-power-fac-optics-cooling",
@@ -2404,7 +2476,7 @@
         "hide_cta": true,
         "date": "2026-11-25",
         "modified": "2026-11-26",
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       }
     },
     {
@@ -2509,7 +2581,7 @@
           "button": "Poznaj LUMOS i możliwości leasingu",
           "url": "/nowe/lumos/"
         },
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "kak-kupit-bu-lazer-dlya-epilyatsii-bez-riska",
@@ -2611,7 +2683,7 @@
           "button": "Узнать больше о LUMOS и лизинге",
           "url": "/ru/novye/lumos/"
         },
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "how-to-buy-a-used-hair-removal-laser-safely",
@@ -2713,7 +2785,7 @@
           "button": "Explore LUMOS and leasing options",
           "url": "/en/new/lumos/"
         },
-        "author_key": "dmytro"
+        "author_key": "oleksandr"
       }
     },
     {
@@ -2742,7 +2814,7 @@
           "Beauty business startup in Poland",
           "Laser hair removal studio"
         ],
-        "author_key": "oleksandr"
+        "author_key": "sofiia"
       },
       "ru": {
         "slug": "kak-otkryt-kosmetologicheskiy-kabinet-v-polshe",
@@ -2769,7 +2841,7 @@
           "Beauty business startup in Poland",
           "Laser hair removal studio"
         ],
-        "author_key": "oleksandr"
+        "author_key": "sofiia"
       },
       "en": {
         "slug": "how-to-open-a-beauty-clinic-in-poland",
@@ -2796,7 +2868,7 @@
           "Beauty business startup in Poland",
           "Laser hair removal studio"
         ],
-        "author_key": "oleksandr"
+        "author_key": "sofiia"
       }
     },
     {
@@ -3191,10 +3263,6 @@
         "date": "2026-12-03",
         "modified": "2026-12-03",
         "date_display": "3 grudnia 2026",
-        "author": "Redakcja LTS Market",
-        "author_meta": "Redakcja LTS Market",
-        "author_schema_name": "LTS Market",
-        "author_url": "https://ltsmarket.pl/",
         "articleSection": "Technologie kosmetologiczne",
         "about": [
           {
@@ -3415,7 +3483,8 @@
         "image": "/assets/img/blog/scar-treatment-lasers.jpg",
         "image_alt": "Cztery profesjonalne urządzenia laserowe w gabinecie zabiegowym",
         "image_width": 1536,
-        "image_height": 1024
+        "image_height": 1024,
+        "author_key": "oleksandr"
       },
       "ru": {
         "slug": "lazery-dlya-korrektsii-rubtsov",
@@ -3428,10 +3497,6 @@
         "date": "2026-12-03",
         "modified": "2026-12-03",
         "date_display": "3 декабря 2026",
-        "author": "Редакция LTS Market",
-        "author_meta": "Редакция LTS Market",
-        "author_schema_name": "LTS Market",
-        "author_url": "https://ltsmarket.pl/",
         "articleSection": "Косметологические технологии",
         "about": [
           {
@@ -3652,7 +3717,8 @@
         "image": "/assets/img/blog/scar-treatment-lasers.jpg",
         "image_alt": "Четыре профессиональных лазерных аппарата в процедурном кабинете",
         "image_width": 1536,
-        "image_height": 1024
+        "image_height": 1024,
+        "author_key": "oleksandr"
       },
       "en": {
         "slug": "lasers-for-scar-treatment",
@@ -3665,10 +3731,6 @@
         "date": "2026-12-03",
         "modified": "2026-12-03",
         "date_display": "3 December 2026",
-        "author": "LTS Market Editorial Team",
-        "author_meta": "LTS Market Editorial Team",
-        "author_schema_name": "LTS Market",
-        "author_url": "https://ltsmarket.pl/",
         "articleSection": "Beauty technologies",
         "about": [
           {
@@ -3889,7 +3951,751 @@
         "image": "/assets/img/blog/scar-treatment-lasers.jpg",
         "image_alt": "Four professional laser systems in a treatment room",
         "image_width": 1536,
-        "image_height": 1024
+        "image_height": 1024,
+        "author_key": "oleksandr"
+      }
+    },
+    {
+      "pl": {
+        "slug": "sztuczna-inteligencja-laser-diodowy-lumos",
+        "title": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+        "seo": "Laser diodowy LUMOS z AI – oszczędność czasu w salonie | LTS Market",
+        "description": "Jak sztuczna inteligencja w laserze LUMOS usprawnia pracę specjalistów depilacji laserowej? Dermatoskop, dobór parametrów, CRM i korzyści dla salonów beauty.",
+        "card_title": "Sztuczna inteligencja w laserze LUMOS",
+        "home_card_title": "Sztuczna inteligencja w laserze LUMOS",
+        "card_description": "Jak AI, dermatoskop i elektroniczna dokumentacja klienta pomagają usprawnić codzienną pracę salonów beauty.",
+        "category": "Technologie i wyposażenie",
+        "home_category": "Technologie i wyposażenie",
+        "articleSection": "Technologie i wyposażenie",
+        "date": "2026-12-08",
+        "modified": "2026-12-08",
+        "lead": "Właściciel salonu beauty, który inwestuje w nowoczesny laser diodowy, kupuje znacznie więcej niż urządzenie emitujące energię laserową. Inwestuje również w organizację pracy swojego zespołu, jakość obsługi klientów oraz czas, który każdego dnia przeznacza na wykonywanie zabiegów.",
+        "intro_html": "<p>Przez lata rozwój urządzeń do depilacji laserowej koncentrował się przede wszystkim na mocy, długościach fal, skuteczności chłodzenia oraz ergonomii głowic zabiegowych. Wszystkie te elementy pozostają istotne. Jednak współczesna technologia zaczyna rozwiązywać również problemy, które wcześniej pozostawały wyłącznie w gestii operatora urządzenia.</p>\n<p>Jednym z takich rozwiązań jest sztuczna inteligencja zintegrowana z <a href=\"/nowe/lumos/\">laserem diodowym LUMOS</a>, dostępnym w <a href=\"/nowe.html\">ofercie LTS Market</a>.</p>\n<p>Nie jest to kolejna aplikacja, którą należy instalować na komputerze lub telefonie. To funkcjonalność urządzenia wspierająca specjalistę bezpośrednio podczas przygotowania do depilacji laserowej.</p>",
+        "sections": [
+          [
+            "W skrócie",
+            ""
+          ],
+          [
+            "Najdroższym zasobem salonu beauty jest czas",
+            ""
+          ],
+          [
+            "Jak działa sztuczna inteligencja w laserze LUMOS?",
+            ""
+          ],
+          [
+            "Jedna minuta w praktyce. Doświadczenie VELORA Studio",
+            ""
+          ],
+          [
+            "Ile czasu może zaoszczędzić salon?",
+            ""
+          ],
+          [
+            "Elektroniczna karta klienta. Koniec z rozproszoną dokumentacją",
+            ""
+          ],
+          [
+            "Łatwiejsze wdrażanie nowych pracowników",
+            ""
+          ],
+          [
+            "Standaryzacja pracy w salonach zatrudniających kilku specjalistów",
+            ""
+          ],
+          [
+            "Czy sztuczna inteligencja zastąpi specjalistę?",
+            ""
+          ],
+          [
+            "LUMOS to więcej niż sztuczna inteligencja",
+            ""
+          ],
+          [
+            "Nowoczesna technologia potrzebuje profesjonalnego serwisu",
+            ""
+          ],
+          [
+            "Przyszłość branży beauty już jest dostępna",
+            ""
+          ],
+          [
+            "Najczęściej zadawane pytania",
+            ""
+          ]
+        ],
+        "sections_html": [
+          [
+            "W skrócie",
+            "<ul><li>LUMOS wykorzystuje dermatoskop oraz analizę obrazu wspomaganą sztuczną inteligencją.</li><li>System proponuje ustawienia na podstawie widocznych cech skóry i owłosienia.</li><li>W praktycznym teście VELORA Studio analiza i zastosowanie rekomendacji zajęły około jednej minuty.</li><li>Elektroniczna dokumentacja klienta ułatwia organizację kolejnych wizyt.</li><li>AI wspiera specjalistę, ale nie zastępuje jego kwalifikacji ani odpowiedzialności.</li></ul>"
+          ],
+          [
+            "Najdroższym zasobem salonu beauty jest czas",
+            "<p>Każdy właściciel salonu zna sytuację, w której nawet dobrze zaplanowany grafik zaczyna się przesuwać. Konsultacja trwa dłużej, klient wymaga dodatkowych wyjaśnień, a przygotowanie urządzenia zajmuje kolejne minuty.</p>\n<p>W skali jednej wizyty może wydawać się to nieistotne. W skali miesiąca czas poświęcony na powtarzalne czynności techniczne staje się jednak realnym kosztem organizacyjnym.</p>\n<p>Nowoczesne wyposażenie powinno pomagać specjalistom ograniczać takie czynności, nie obniżając standardów bezpieczeństwa.</p>\n<p>Właśnie tutaj pojawia się praktyczna wartość sztucznej inteligencji w laserze LUMOS.</p>\n<p>Zamiast samodzielnie wykonywać wszystkie etapy wstępnej konfiguracji, operator otrzymuje propozycję parametrów przygotowaną na podstawie analizy obrazu. Może ją ocenić, zaakceptować lub odpowiednio zmodyfikować.</p>\n<p>Mniej czasu poświęconego na obsługę interfejsu oznacza więcej uwagi dla klienta.</p>"
+          ],
+          [
+            "Jak działa sztuczna inteligencja w laserze LUMOS?",
+            "<p>System AI w urządzeniu LUMOS wspiera analizę widocznych właściwości skóry i owłosienia oraz przygotowanie rekomendowanych ustawień lasera.</p>\n<p>Proces obejmuje cztery podstawowe etapy.</p>\n<h3>1. Wykonanie zdjęcia dermatoskopowego</h3>\n<p>Specjalista wykonuje zdjęcie wybranego obszaru skóry za pomocą dermatoskopu współpracującego z urządzeniem.</p>\n<p>Powiększony obraz dostarcza dodatkowych informacji o wyglądzie skóry, pigmentacji i grubości włosów.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp\" alt=\"Dermatoskopowe zdjęcie skóry i włosów w interfejsie LUMOS przed analizą AI.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Dermatoskopowe zdjęcie skóry i włosów w interfejsie LUMOS przed analizą AI.</figcaption></figure><h3>2. Analiza obrazu</h3>\n<p>System wykorzystuje sztuczną inteligencję do analizy widocznych cech skóry i owłosienia.</p>\n<p>Operator nie musi przenosić zdjęcia do zewnętrznej aplikacji ani ręcznie przepisywać wyników do urządzenia.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-artificial-intelligence-analysis.webp\" alt=\"Analiza obrazu skóry i włosów w systemie AI lasera LUMOS.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Analiza obrazu skóry i włosów w systemie AI lasera LUMOS.</figcaption></figure><h3>3. Rekomendacja parametrów</h3>\n<p>Na podstawie analizy LUMOS przedstawia proponowane ustawienia.</p>\n<p>Specjalista otrzymuje punkt wyjścia do indywidualnej konfiguracji urządzenia, uwzględniając również wywiad, przeciwwskazania i aktualny stan skóry.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-ai-recommended-parameters.webp\" alt=\"Wyniki analizy AI w LUMOS z rekomendacją 27 J i 5 Hz.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Wyniki analizy AI w LUMOS z rekomendacją 27 J i 5 Hz.</figcaption></figure><h3>4. Zastosowanie ustawień</h3>\n<p>Po akceptacji rekomendowane parametry mogą zostać przeniesione do głównego interfejsu lasera.</p>\n<p>Operator zachowuje kontrolę nad ostatecznymi ustawieniami oraz momentem rozpoczęcia zabiegu.</p>\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-treatment-configuration-interface.webp\" alt=\"Główny interfejs LUMOS po zastosowaniu rekomendacji: 27 J, 21 ms i 5 Hz.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Główny interfejs LUMOS po zastosowaniu rekomendacji: 27 J, 21 ms i 5 Hz.</figcaption></figure>"
+          ],
+          [
+            "Jedna minuta w praktyce. Doświadczenie VELORA Studio",
+            "<p>8 grudnia 2026 roku VELORA Studio we Wrocławiu opublikowało wyniki praktycznego testu funkcji AI dostępnej w laserze LUMOS dostarczonym przez LTS Market.</p>\n<p>Test obejmował analizę skóry i owłosienia na ręce mężczyzny.</p>\n<p>Od wykonania zdjęcia do zastosowania rekomendowanych ustawień minęło około 60 sekund.</p>\n<p>Dla właściciela salonu istotne jest to, że funkcjonalność została pokazana podczas rzeczywistej obsługi urządzenia, a nie wyłącznie w prezentacji handlowej.</p>\n<p>Należy jednak odróżnić czas analizy i konfiguracji od czasu pełnej konsultacji oraz przygotowania klienta.</p>\n<p>Szczegółowy przebieg testu wraz z dokumentacją fotograficzną można zobaczyć w artykule VELORA Studio:</p>\n<p><a href=\"https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/\">Jak wykorzystujemy sztuczną inteligencję w depilacji laserowej?</a></p>"
+          ],
+          [
+            "Ile czasu może zaoszczędzić salon?",
+            "<p>Rzeczywista oszczędność zależy od dotychczasowego sposobu pracy, doświadczenia operatora oraz liczby wykonywanych zabiegów.</p>\n<p>Rozważmy przykładowy salon wykonujący 10 zabiegów dziennie przez 22 dni w miesiącu.</p>\n<div class=\"blog-table-wrap\"><table><thead><tr><th scope=\"col\">Oszczędność na jednej wizycie</th><th scope=\"col\">Dziennie</th><th scope=\"col\">Miesięcznie</th><th scope=\"col\">Rocznie</th></tr></thead><tbody><tr><td>1 minuta</td><td>10 min</td><td>3 godz. 40 min</td><td>44 godz.</td></tr><tr><td>2 minuty</td><td>20 min</td><td>7 godz. 20 min</td><td>88 godz.</td></tr><tr><td>3 minuty</td><td>30 min</td><td>11 godz.</td><td>132 godz.</td></tr><tr><td>5 minut</td><td>50 min</td><td>18 godz. 20 min</td><td>220 godz.</td></tr></tbody></table></div>\n<p>Są to obliczenia modelowe, a nie wyniki pomiaru oszczędności czasu urządzenia LUMOS.</p>\n<p>Jeżeli przyjmiemy przykładowy koszt godziny pracy specjalisty na poziomie 80 zł, odzyskanie 132 godzin w ciągu roku odpowiada wartości organizacyjnej 10 560 zł.</p>\n<p>Nie oznacza to automatycznego zwiększenia przychodów ani zmniejszenia kosztów zatrudnienia. Pokazuje jednak, jaką wartość może mieć ograniczenie powtarzalnych czynności.</p>\n<p>Odzyskany czas można wykorzystać na konsultacje, obsługę klientów, organizację pracy lub dodatkowe wizyty, jeżeli pozwala na to grafik.</p>"
+          ],
+          [
+            "Elektroniczna karta klienta. Koniec z rozproszoną dokumentacją",
+            "<p>Wraz z rozwojem salonu rośnie liczba klientów, wizyt i informacji, które należy uporządkować.</p>\n<p>LUMOS umożliwia wykorzystanie elektronicznej dokumentacji klienta oraz przechowywanie zdjęć dermatoskopowych w systemie CRM.</p>\n<p>Podczas kolejnych wizyt specjalista może wrócić do wcześniejszej dokumentacji, porównać wygląd owłosienia i uwzględnić historię serii zabiegowej.</p>\n<p>Ma to szczególne znaczenie w salonach, w których pracuje kilku specjalistów.</p>\n<p>Uporządkowana dokumentacja pomaga zachować ciągłość obsługi, nawet jeżeli kolejną wizytę prowadzi inny członek zespołu.</p>\n<p>Dane klientów należy przetwarzać zgodnie z RODO, z odpowiednią podstawą prawną, kontrolą dostępu i zasadami przechowywania dokumentacji.</p>"
+          ],
+          [
+            "Łatwiejsze wdrażanie nowych pracowników",
+            "<p>Rozwój salonu często wiąże się z zatrudnianiem kolejnych specjalistów.</p>\n<p>Każdy z nich musi poznać urządzenie, jego interfejs, możliwości oraz zasady bezpiecznej eksploatacji.</p>\n<p>System rekomendacji parametrów może ułatwiać zapoznanie się z logiką obsługi lasera i wspierać bardziej uporządkowany sposób pracy.</p>\n<p>Nie oznacza to, że niedoświadczony pracownik może samodzielnie wykonywać zabiegi bez odpowiedniego przygotowania.</p>\n<p>AI nie zastępuje szkolenia. Może jednak stać się wartościowym narzędziem wspierającym przeszkolony personel.</p>"
+          ],
+          [
+            "Standaryzacja pracy w salonach zatrudniających kilku specjalistów",
+            "<p>Właściciel salonu powinien dążyć do tego, aby jakość obsługi klienta nie zależała wyłącznie od indywidualnych przyzwyczajeń konkretnego pracownika.</p>\n<p>Wspólny sposób analizy skóry i owłosienia, jednolity interfejs oraz uporządkowana dokumentacja pomagają budować spójne procedury wewnętrzne.</p>\n<p>System AI w laserze LUMOS może wspierać ten proces.</p>\n<p>Nie chodzi o stosowanie identycznych parametrów u wszystkich klientów. Przeciwnie: chodzi o powtarzalny sposób przygotowania do indywidualnie konfigurowanego zabiegu.</p>\n<p>To szczególnie istotne dla rozwijających się salonów oraz przedsiębiorców planujących otwarcie kolejnych placówek.</p>"
+          ],
+          [
+            "Czy sztuczna inteligencja zastąpi specjalistę?",
+            "<p>Nie. I nie powinna.</p>\n<p>Sztuczna inteligencja może wspierać analizę obrazu i rekomendować ustawienia, ale nie przeprowadzi pełnego wywiadu, nie oceni wszystkich przeciwwskazań i nie zastąpi obserwacji reakcji klienta.</p>\n<p>Sam obraz nie pozwala również na pełną ocenę fototypu według skali Fitzpatricka.</p>\n<p>Ostateczna decyzja dotycząca parametrów i przebiegu zabiegu pozostaje po stronie odpowiednio przygotowanego specjalisty.</p>\n<p>Największą wartością AI jest wspieranie jego kompetencji, a nie próba ich zastąpienia.</p>"
+          ],
+          [
+            "LUMOS to więcej niż sztuczna inteligencja",
+            "<p>System analizy obrazu jest jednym z elementów technologicznych urządzenia.</p>\n<p>LUMOS łączy również:</p>\n<ul><li>cztery długości fal;</li><li>system chłodzenia ICE Flow;</li><li>optykę FAC;</li><li>dermatoskop;</li><li>rekomendowanie parametrów;</li><li>elektroniczną dokumentację klienta.</li></ul>\n<p>Połączenie tych funkcji pozwala spojrzeć na urządzenie nie tylko jako na laser diodowy, lecz również jako na narzędzie wspierające organizację pracy nowoczesnego salonu.</p>"
+          ],
+          [
+            "Nowoczesna technologia potrzebuje profesjonalnego serwisu",
+            "<p>Zaawansowane oprogramowanie nie eliminuje konieczności regularnej konserwacji urządzenia.</p>\n<p>Stan układu chłodzenia, filtrów, elementów optycznych i modułów laserowych pozostaje istotny dla prawidłowej eksploatacji.</p>\n<p>Dlatego LTS Market współpracuje z Laser Tech Service, zapewniając wsparcie techniczne oraz obsługę gwarancyjną i pogwarancyjną zgodnie z warunkami zakupu.</p>\n<p>Dla właściciela salonu dostęp do profesjonalnego serwisu jest równie istotnym elementem inwestycji jak funkcjonalność samego urządzenia.</p>\n<p>Więcej informacji: <a href=\"https://lasertechservice.pl/\">Laser Tech Service – profesjonalny serwis laserów kosmetycznych</a>.</p>"
+          ],
+          [
+            "Przyszłość branży beauty już jest dostępna",
+            "<p>Jeszcze kilka lat temu sztuczna inteligencja w urządzeniach do depilacji laserowej mogła wydawać się odległą perspektywą.</p>\n<p>Dzisiaj właściciele salonów mogą korzystać z takich rozwiązań w codziennej pracy.</p>\n<p>Warto jednak oceniać technologię nie na podstawie liczby modnych określeń w materiałach reklamowych, lecz na podstawie jej rzeczywistej użyteczności.</p>\n<p>Czy pomaga oszczędzać czas? Czy ułatwia pracę zespołu? Czy wspiera indywidualne podejście do klienta? Czy pozwala lepiej organizować dokumentację?</p>\n<p>LUMOS pokazuje, jak współczesny laser diodowy może odpowiadać na te potrzeby.</p>\n<p>W LTS Market wierzymy, że profesjonalne wyposażenie powinno rozwijać się razem z biznesem, który z niego korzysta.</p>"
+          ],
+          [
+            "Najczęściej zadawane pytania",
+            "<h3>Czy laser LUMOS posiada zintegrowaną sztuczną inteligencję?</h3>\n<p>Tak. Urządzenie wykorzystuje analizę obrazu skóry i owłosienia wspomaganą AI oraz funkcję rekomendowania ustawień.</p>\n<h3>Ile trwa analiza AI w laserze LUMOS?</h3>\n<p>W praktycznym teście VELORA Studio analiza wraz z wykonaniem zdjęcia i zastosowaniem rekomendacji zajęła około jednej minuty.</p>\n<h3>Czy AI skraca czas całego zabiegu depilacji laserowej?</h3>\n<p>Może usprawnić etap analizy i konfiguracji urządzenia. Czas całego zabiegu zależy od obszaru ciała, przygotowania klienta oraz innych czynników.</p>\n<h3>Czy specjalista może zmienić rekomendowane parametry?</h3>\n<p>Tak. Ostateczne ustawienia zatwierdza odpowiednio przygotowany operator urządzenia.</p>\n<h3>Czy LUMOS posiada elektroniczną kartę klienta?</h3>\n<p>Tak. System umożliwia prowadzenie elektronicznej dokumentacji i przechowywanie zdjęć dermatoskopowych.</p>\n<h3>Czy sztuczna inteligencja ułatwia szkolenie pracowników?</h3>\n<p>Może wspierać naukę obsługi interfejsu i organizację pracy, ale nie zastępuje profesjonalnego szkolenia.</p>\n<h3>Czy AI gwarantuje bezpieczeństwo i skuteczność depilacji?</h3>\n<p>Nie. Bezpieczeństwo i skuteczność zależą również od kwalifikacji klienta, parametrów, doświadczenia specjalisty oraz stanu technicznego urządzenia.</p>\n<h3>Czy laser LUMOS wymaga regularnego serwisowania?</h3>\n<p>Tak. Urządzenie należy konserwować zgodnie z zaleceniami producenta, niezależnie od zastosowanych funkcji AI.</p>\n<h3>Czy LUMOS można kupić w <a href=\"/leasing.html\">leasingu</a>?</h3>\n<p>Tak. LTS Market oferuje możliwość finansowania nowych urządzeń w ramach leasingu, zgodnie z warunkami finansowania.</p>\n<h3>Gdzie można kupić laser diodowy LUMOS z AI?</h3>\n<p>Urządzenie jest dostępne w ofercie LTS Market na terenie Polski.</p>"
+          ]
+        ],
+        "faq_schema": [
+          [
+            "Czy laser LUMOS posiada zintegrowaną sztuczną inteligencję?",
+            "Tak. Urządzenie wykorzystuje analizę obrazu skóry i owłosienia wspomaganą AI oraz funkcję rekomendowania ustawień."
+          ],
+          [
+            "Ile trwa analiza AI w laserze LUMOS?",
+            "W praktycznym teście VELORA Studio analiza wraz z wykonaniem zdjęcia i zastosowaniem rekomendacji zajęła około jednej minuty."
+          ],
+          [
+            "Czy AI skraca czas całego zabiegu depilacji laserowej?",
+            "Może usprawnić etap analizy i konfiguracji urządzenia. Czas całego zabiegu zależy od obszaru ciała, przygotowania klienta oraz innych czynników."
+          ],
+          [
+            "Czy specjalista może zmienić rekomendowane parametry?",
+            "Tak. Ostateczne ustawienia zatwierdza odpowiednio przygotowany operator urządzenia."
+          ],
+          [
+            "Czy LUMOS posiada elektroniczną kartę klienta?",
+            "Tak. System umożliwia prowadzenie elektronicznej dokumentacji i przechowywanie zdjęć dermatoskopowych."
+          ],
+          [
+            "Czy sztuczna inteligencja ułatwia szkolenie pracowników?",
+            "Może wspierać naukę obsługi interfejsu i organizację pracy, ale nie zastępuje profesjonalnego szkolenia."
+          ],
+          [
+            "Czy AI gwarantuje bezpieczeństwo i skuteczność depilacji?",
+            "Nie. Bezpieczeństwo i skuteczność zależą również od kwalifikacji klienta, parametrów, doświadczenia specjalisty oraz stanu technicznego urządzenia."
+          ],
+          [
+            "Czy laser LUMOS wymaga regularnego serwisowania?",
+            "Tak. Urządzenie należy konserwować zgodnie z zaleceniami producenta, niezależnie od zastosowanych funkcji AI."
+          ],
+          [
+            "Czy LUMOS można kupić w leasingu?",
+            "Tak. LTS Market oferuje możliwość finansowania nowych urządzeń w ramach leasingu, zgodnie z warunkami finansowania."
+          ],
+          [
+            "Gdzie można kupić laser diodowy LUMOS z AI?",
+            "Urządzenie jest dostępne w ofercie LTS Market na terenie Polski."
+          ]
+        ],
+        "context_links_only": true,
+        "social_image": "/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+        "image_alt": "Dermatoskopowe zdjęcie skóry i włosów w interfejsie LUMOS przed analizą AI.",
+        "image_width": 1672,
+        "image_height": 941,
+        "standard_cta": {
+          "title": "Poznaj laser diodowy LUMOS",
+          "description": "Dowiedz się, jak nowoczesna technologia może wspierać rozwój Twojego salonu. <a href=\"/kontakt.html\">Skontaktuj się z zespołem LTS Market</a>, aby poznać szczegóły oferty, szkolenia oraz dostępne możliwości finansowania.",
+          "include_links_in_markdown": true,
+          "buttons": [
+            {
+              "label": "Poznaj laser diodowy LUMOS",
+              "url": "/nowe/lumos/"
+            }
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Artificial Intelligence"
+          },
+          {
+            "@type": "Thing",
+            "name": "Dermatoscopy"
+          },
+          {
+            "@type": "Thing",
+            "name": "Diode Laser"
+          },
+          {
+            "@type": "Thing",
+            "name": "Laser Hair Removal"
+          },
+          {
+            "@type": "Thing",
+            "name": "CRM"
+          },
+          {
+            "@id": "https://ltsmarket.pl/nowe/lumos/#product"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Organization",
+            "name": "VELORA Studio",
+            "url": "https://velora-studio.pl/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Laser Tech Service",
+            "url": "https://lasertechservice.pl/"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland"
+          },
+          {
+            "@type": "City",
+            "name": "Wrocław"
+          }
+        ],
+        "citation": {
+          "@type": "BlogPosting",
+          "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+        },
+        "hasPart": [
+          {
+            "@type": "CreativeWork",
+            "name": "Jedna minuta w praktyce. Doświadczenie VELORA Studio",
+            "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/#section-4",
+            "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+            "description": "Wynik konkretnego testu VELORA Studio: około 60 sekund od wykonania zdjęcia do zastosowania rekomendowanych ustawień."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Ile czasu może zaoszczędzić salon?",
+            "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/#section-5",
+            "description": "Są to obliczenia modelowe, a nie wyniki pomiaru oszczędności czasu urządzenia LUMOS."
+          }
+        ],
+        "author_key": "oleksandr"
+      },
+      "ru": {
+        "slug": "iskusstvennyy-intellekt-diodnyy-lazer-lumos",
+        "title": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+        "seo": "Диодный лазер LUMOS с ИИ для салонов красоты | LTS Market",
+        "description": "Как искусственный интеллект в лазере LUMOS упрощает работу мастеров лазерной эпиляции. Дерматоскоп, подбор параметров, CRM и экономия рабочего времени.",
+        "card_title": "Искусственный интеллект в лазере LUMOS",
+        "home_card_title": "Искусственный интеллект в лазере LUMOS",
+        "card_description": "Как ИИ, дерматоскоп и электронная карточка клиента помогают упростить работу мастеров и салонов красоты.",
+        "category": "Технологии и оборудование",
+        "home_category": "Технологии и оборудование",
+        "articleSection": "Технологии и оборудование",
+        "date": "2026-12-08",
+        "modified": "2026-12-08",
+        "lead": "Приобретая современный диодный лазер, владелец салона красоты инвестирует не только в оборудование. Он инвестирует в организацию работы сотрудников, качество обслуживания клиентов и время, необходимое для выполнения ежедневных задач.",
+        "intro_html": "<p>На протяжении многих лет развитие оборудования для лазерной эпиляции было сосредоточено преимущественно на мощности, длинах волн, эффективности охлаждения и эргономике манипул.</p>\n<p>Сегодня технологии позволяют решать и другие задачи: упрощать подготовку оборудования, систематизировать информацию о клиентах и помогать специалистам в выборе рабочих параметров.</p>\n<p>Одним из таких решений является искусственный интеллект, интегрированный в <a href=\"/ru/novye/lumos/\">диодный лазер LUMOS (Люмос)</a>, представленный в <a href=\"/ru/nowe.html\">ассортименте LTS Market</a>.</p>\n<p>Это не отдельная программа, которую необходимо устанавливать на телефон или компьютер. Функция анализа изображения доступна непосредственно в интерфейсе аппарата.</p>",
+        "sections": [
+          [
+            "Коротко о главном",
+            ""
+          ],
+          [
+            "Время как ресурс бизнеса",
+            ""
+          ],
+          [
+            "Как работает искусственный интеллект в лазере LUMOS?",
+            ""
+          ],
+          [
+            "Практический пример: одна минута в VELORA Studio",
+            ""
+          ],
+          [
+            "Сколько рабочего времени может сэкономить салон?",
+            ""
+          ],
+          [
+            "Электронная карточка клиента и CRM",
+            ""
+          ],
+          [
+            "Адаптация новых сотрудников",
+            ""
+          ],
+          [
+            "Единые стандарты работы салона",
+            ""
+          ],
+          [
+            "Может ли искусственный интеллект заменить мастера?",
+            ""
+          ],
+          [
+            "LUMOS — больше, чем искусственный интеллект",
+            ""
+          ],
+          [
+            "Технологии требуют профессионального обслуживания",
+            ""
+          ],
+          [
+            "Будущее beauty-индустрии уже доступно",
+            ""
+          ],
+          [
+            "Часто задаваемые вопросы",
+            ""
+          ]
+        ],
+        "sections_html": [
+          [
+            "Коротко о главном",
+            "<ul><li>LUMOS оснащён дерматоскопом и системой анализа изображения с использованием искусственного интеллекта.</li><li>Аппарат предлагает настройки на основании видимых характеристик кожи и волос.</li><li>Практический тест VELORA Studio показал, что анализ и применение рекомендаций могут занимать около одной минуты.</li><li>Электронная карточка клиента помогает организовать историю процедур.</li><li>Искусственный интеллект дополняет профессиональные знания мастера, но не заменяет их.</li></ul>"
+          ],
+          [
+            "Время как ресурс бизнеса",
+            "<p>Владелец салона ежедневно сталкивается с необходимостью организовать работу так, чтобы сотрудники успевали обслуживать клиентов без спешки и нарушения стандартов.</p>\n<p>Дополнительные минуты, затраченные на повторяющиеся технические действия, постепенно превращаются в часы.</p>\n<p>Современное оборудование должно помогать специалистам сокращать количество таких действий.</p>\n<p>LUMOS предлагает мастеру предварительные настройки на основании анализа изображения. Специалист может оценить предложенные параметры и при необходимости изменить их.</p>\n<p>Это позволяет уделять меньше внимания рутинным операциям в интерфейсе аппарата и больше внимания самому клиенту.</p>"
+          ],
+          [
+            "Как работает искусственный интеллект в лазере LUMOS?",
+            "<p>Работа системы состоит из четырёх основных этапов.</p>\n<h3>1. Получение дерматоскопического изображения</h3>\n<p>Специалист фотографирует выбранный участок кожи при помощи дерматоскопа.</p>\n<p>Увеличенное изображение позволяет получить дополнительные сведения о видимых характеристиках кожи, цвете и толщине волос.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp\" alt=\"Дерматоскопическое изображение кожи и волос в интерфейсе LUMOS перед анализом ИИ.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Дерматоскопическое изображение кожи и волос в интерфейсе LUMOS перед анализом ИИ.</figcaption></figure><h3>2. Анализ изображения</h3>\n<p>Интегрированная система искусственного интеллекта анализирует полученное изображение.</p>\n<p>Мастеру не требуется использовать сторонние приложения или вручную переносить информацию между программами.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-artificial-intelligence-analysis.webp\" alt=\"Анализ изображения кожи и волос системой ИИ лазера LUMOS.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Анализ изображения кожи и волос системой ИИ лазера LUMOS.</figcaption></figure><h3>3. Рекомендация параметров</h3>\n<p>Аппарат предлагает предварительные рабочие настройки.</p>\n<p>Специалист оценивает рекомендации с учётом консультации, противопоказаний, состояния кожи и индивидуальных особенностей клиента.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-ai-recommended-parameters.webp\" alt=\"Результаты анализа ИИ в LUMOS с рекомендацией 27 Дж и 5 Гц.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Результаты анализа ИИ в LUMOS с рекомендацией 27 Дж и 5 Гц.</figcaption></figure><h3>4. Применение настроек</h3>\n<p>После подтверждения рекомендованные параметры переносятся в основной интерфейс устройства.</p>\n<p>Окончательное решение о настройках и начале процедуры остаётся за специалистом.</p>\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-treatment-configuration-interface.webp\" alt=\"Основной интерфейс LUMOS после применения рекомендаций: 27 Дж, 21 мс и 5 Гц.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Основной интерфейс LUMOS после применения рекомендаций: 27 Дж, 21 мс и 5 Гц.</figcaption></figure>"
+          ],
+          [
+            "Практический пример: одна минута в VELORA Studio",
+            "<p>8 декабря 2026 года студия VELORA во Вроцлаве опубликовала результаты практического тестирования системы искусственного интеллекта аппарата LUMOS, поставленного компанией LTS Market.</p>\n<p>В ходе теста специалисты проанализировали кожу и волосы на руке мужчины.</p>\n<p>От получения дерматоскопического изображения до применения рекомендованных настроек прошло около 60 секунд.</p>\n<p>Для владельца салона этот пример интересен тем, что демонстрирует реальную работу оборудования, а не только заявленные возможности.</p>\n<p>Важно понимать: одна минута относится к анализу изображения и предварительной конфигурации аппарата, а не ко всей консультации или процедуре.</p>\n<p>Подробнее: <a href=\"https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/\">Практическое применение искусственного интеллекта в VELORA Studio</a>.</p>"
+          ],
+          [
+            "Сколько рабочего времени может сэкономить салон?",
+            "<p>Рассмотрим условный салон, выполняющий 10 процедур ежедневно в течение 22 рабочих дней в месяц.</p>\n<div class=\"blog-table-wrap\"><table><thead><tr><th scope=\"col\">Экономия на одной процедуре</th><th scope=\"col\">В день</th><th scope=\"col\">В месяц</th><th scope=\"col\">В год</th></tr></thead><tbody><tr><td>1 минута</td><td>10 мин</td><td>3 ч 40 мин</td><td>44 ч</td></tr><tr><td>2 минуты</td><td>20 мин</td><td>7 ч 20 мин</td><td>88 ч</td></tr><tr><td>3 минуты</td><td>30 мин</td><td>11 ч</td><td>132 ч</td></tr><tr><td>5 минут</td><td>50 мин</td><td>18 ч 20 мин</td><td>220 ч</td></tr></tbody></table></div>\n<p>Эти расчёты являются условной экономической моделью, а не измеренными показателями экономии времени аппарата LUMOS.</p>\n<p>При условной стоимости рабочего часа специалиста 80 злотых 132 часа соответствуют организационной стоимости 10 560 злотых в год.</p>\n<p>Это не гарантированная дополнительная прибыль. Однако такой пример позволяет понять экономическую ценность оптимизации повторяющихся действий.</p>\n<p>Освободившееся время можно направить на консультации, обслуживание клиентов, организацию работы или дополнительные записи при наличии свободных интервалов.</p>"
+          ],
+          [
+            "Электронная карточка клиента и CRM",
+            "<p>Чем больше клиентов обслуживает салон, тем важнее становится систематизация информации.</p>\n<p>Электронная документация LUMOS позволяет сохранять дерматоскопические изображения в карточке клиента и возвращаться к ним во время последующих визитов.</p>\n<p>Мастер получает возможность сравнивать внешний вид волос и учитывать историю курса процедур.</p>\n<p>Особенно полезна эта функция в салонах, где с клиентами работают несколько специалистов.</p>\n<p>Единая документация помогает поддерживать последовательность обслуживания при смене мастера.</p>\n<p>Хранение и обработка персональных данных должны осуществляться в соответствии с GDPR и внутренними правилами защиты информации.</p>"
+          ],
+          [
+            "Адаптация новых сотрудников",
+            "<p>При расширении бизнеса владелец салона неизбежно сталкивается с необходимостью обучать новых специалистов.</p>\n<p>Каждый сотрудник должен освоить интерфейс оборудования, особенности его эксплуатации и правила безопасного проведения процедур.</p>\n<p>Интегрированная система рекомендаций может облегчить освоение интерфейса и помочь сформировать последовательный рабочий процесс.</p>\n<p>Однако искусственный интеллект не заменяет профессионального обучения и не является основанием для допуска неподготовленного сотрудника к самостоятельной работе.</p>"
+          ],
+          [
+            "Единые стандарты работы салона",
+            "<p>Качество обслуживания не должно зависеть исключительно от индивидуальных привычек конкретного мастера.</p>\n<p>Единый порядок анализа кожи и волос, электронная документация и понятный интерфейс помогают формировать общие рабочие стандарты.</p>\n<p>При этом стандартизация не означает использование одинаковых параметров для всех клиентов.</p>\n<p>Речь идёт о едином подходе к индивидуальной подготовке каждой процедуры.</p>\n<p>Для владельцев нескольких салонов такой принцип особенно важен.</p>"
+          ],
+          [
+            "Может ли искусственный интеллект заменить мастера?",
+            "<p>Нет.</p>\n<p>Система может анализировать изображение и предлагать настройки, но она не способна самостоятельно провести полноценную консультацию, исключить все противопоказания и оценить индивидуальную реакцию клиента.</p>\n<p>Одного изображения также недостаточно для полноценного определения фототипа кожи по шкале Фицпатрика.</p>\n<p>Ответственность за окончательный выбор параметров и проведение процедуры остаётся за специалистом.</p>\n<p>Искусственный интеллект должен усиливать профессиональные компетенции человека, а не подменять их.</p>"
+          ],
+          [
+            "LUMOS — больше, чем искусственный интеллект",
+            "<p>В аппарате объединены несколько технологических решений:</p>\n<ul><li>четыре длины волны;</li><li>система охлаждения ICE Flow;</li><li>оптика FAC;</li><li>дерматоскоп;</li><li>система анализа изображения с ИИ;</li><li>рекомендации рабочих параметров;</li><li>электронная документация клиентов.</li></ul>\n<p>Благодаря этому LUMOS можно рассматривать не только как профессиональный диодный лазер, но и как инструмент организации работы современного салона.</p>"
+          ],
+          [
+            "Технологии требуют профессионального обслуживания",
+            "<p>Даже самое современное программное обеспечение не отменяет необходимость технического обслуживания оборудования.</p>\n<p>Состояние системы охлаждения, фильтров, оптических компонентов и лазерных модулей имеет значение для правильной эксплуатации аппарата.</p>\n<p>LTS Market сотрудничает с Laser Tech Service, обеспечивая техническую поддержку, гарантийное и послегарантийное обслуживание в соответствии с условиями приобретения оборудования.</p>\n<p>Подробнее: <a href=\"https://lasertechservice.pl/\">Laser Tech Service — профессиональный ремонт и обслуживание косметологических лазеров</a>.</p>"
+          ],
+          [
+            "Будущее beauty-индустрии уже доступно",
+            "<p>Ещё несколько лет назад искусственный интеллект в аппаратах для лазерной эпиляции мог восприниматься как технология далёкого будущего.</p>\n<p>Сегодня специалисты могут использовать его в повседневной работе.</p>\n<p>Ценность современного оборудования определяется не количеством технологических терминов в рекламных материалах, а тем, насколько оно помогает решать реальные задачи бизнеса.</p>\n<p>Экономить время. Организовывать документацию. Упрощать работу сотрудников. Уделять больше внимания клиентам.</p>\n<p>Именно в этом заключается практическое значение искусственного интеллекта в лазере LUMOS.</p>\n<p>В LTS Market мы считаем, что профессиональное оборудование должно развиваться вместе с бизнесом, который его использует.</p>"
+          ],
+          [
+            "Часто задаваемые вопросы",
+            "<h3>Есть ли в лазере LUMOS искусственный интеллект?</h3>\n<p>Да. Аппарат оснащён системой анализа изображения кожи и волос с использованием ИИ и функцией рекомендации параметров.</p>\n<h3>Сколько времени занимает анализ?</h3>\n<p>В практическом тесте VELORA Studio получение изображения, анализ и применение рекомендаций заняли около одной минуты.</p>\n<h3>Сокращает ли ИИ продолжительность всей процедуры?</h3>\n<p>ИИ может ускорять анализ и настройку оборудования. Продолжительность всей процедуры зависит от индивидуальных обстоятельств.</p>\n<h3>Может ли мастер изменить предложенные настройки?</h3>\n<p>Да. Окончательное решение о параметрах принимает подготовленный специалист.</p>\n<h3>Есть ли в LUMOS электронная карточка клиента?</h3>\n<p>Да. Аппарат позволяет вести электронную документацию и сохранять дерматоскопические изображения.</p>\n<h3>Помогает ли ИИ обучать новых сотрудников?</h3>\n<p>Система может облегчать освоение интерфейса, но не заменяет профессионального обучения.</p>\n<h3>Гарантирует ли ИИ безопасность и эффективность?</h3>\n<p>Нет. Безопасность и эффективность зависят также от квалификации клиента, настроек, опыта мастера и технического состояния аппарата.</p>\n<h3>Нужно ли обслуживать лазер LUMOS?</h3>\n<p>Да. Регулярное техническое обслуживание необходимо независимо от наличия искусственного интеллекта.</p>\n<h3>Можно ли приобрести LUMOS в лизинг?</h3>\n<p>Да. LTS Market предлагает финансирование новых аппаратов на условиях <a href=\"/ru/leasing.html\">лизинга</a>.</p>\n<h3>Где купить диодный лазер LUMOS с искусственным интеллектом?</h3>\n<p>Аппарат представлен в ассортименте LTS Market в Польше.</p>"
+          ]
+        ],
+        "faq_schema": [
+          [
+            "Есть ли в лазере LUMOS искусственный интеллект?",
+            "Да. Аппарат оснащён системой анализа изображения кожи и волос с использованием ИИ и функцией рекомендации параметров."
+          ],
+          [
+            "Сколько времени занимает анализ?",
+            "В практическом тесте VELORA Studio получение изображения, анализ и применение рекомендаций заняли около одной минуты."
+          ],
+          [
+            "Сокращает ли ИИ продолжительность всей процедуры?",
+            "ИИ может ускорять анализ и настройку оборудования. Продолжительность всей процедуры зависит от индивидуальных обстоятельств."
+          ],
+          [
+            "Может ли мастер изменить предложенные настройки?",
+            "Да. Окончательное решение о параметрах принимает подготовленный специалист."
+          ],
+          [
+            "Есть ли в LUMOS электронная карточка клиента?",
+            "Да. Аппарат позволяет вести электронную документацию и сохранять дерматоскопические изображения."
+          ],
+          [
+            "Помогает ли ИИ обучать новых сотрудников?",
+            "Система может облегчать освоение интерфейса, но не заменяет профессионального обучения."
+          ],
+          [
+            "Гарантирует ли ИИ безопасность и эффективность?",
+            "Нет. Безопасность и эффективность зависят также от квалификации клиента, настроек, опыта мастера и технического состояния аппарата."
+          ],
+          [
+            "Нужно ли обслуживать лазер LUMOS?",
+            "Да. Регулярное техническое обслуживание необходимо независимо от наличия искусственного интеллекта."
+          ],
+          [
+            "Можно ли приобрести LUMOS в лизинг?",
+            "Да. LTS Market предлагает финансирование новых аппаратов на условиях лизинга."
+          ],
+          [
+            "Где купить диодный лазер LUMOS с искусственным интеллектом?",
+            "Аппарат представлен в ассортименте LTS Market в Польше."
+          ]
+        ],
+        "context_links_only": true,
+        "social_image": "/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+        "image_alt": "Дерматоскопическое изображение кожи и волос в интерфейсе LUMOS перед анализом ИИ.",
+        "image_width": 1672,
+        "image_height": 941,
+        "standard_cta": {
+          "title": "Познакомьтесь с диодным лазером LUMOS",
+          "description": "<a href=\"/ru/kontakt.html\">Свяжитесь с командой LTS Market</a>, чтобы узнать больше об оборудовании, обучении специалистов и возможностях финансирования.",
+          "include_links_in_markdown": true,
+          "buttons": [
+            {
+              "label": "Познакомьтесь с диодным лазером LUMOS",
+              "url": "/ru/novye/lumos/"
+            }
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Artificial Intelligence"
+          },
+          {
+            "@type": "Thing",
+            "name": "Dermatoscopy"
+          },
+          {
+            "@type": "Thing",
+            "name": "Diode Laser"
+          },
+          {
+            "@type": "Thing",
+            "name": "Laser Hair Removal"
+          },
+          {
+            "@type": "Thing",
+            "name": "CRM"
+          },
+          {
+            "@id": "https://ltsmarket.pl/ru/novye/lumos/#product"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Organization",
+            "name": "VELORA Studio",
+            "url": "https://velora-studio.pl/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Laser Tech Service",
+            "url": "https://lasertechservice.pl/"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland"
+          },
+          {
+            "@type": "City",
+            "name": "Wrocław"
+          }
+        ],
+        "citation": {
+          "@type": "BlogPosting",
+          "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+        },
+        "hasPart": [
+          {
+            "@type": "CreativeWork",
+            "name": "Практический пример: одна минута в VELORA Studio",
+            "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/#section-4",
+            "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+            "description": "Результат конкретного теста VELORA Studio: около 60 секунд от получения изображения до применения рекомендованных настроек."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "Сколько рабочего времени может сэкономить салон?",
+            "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/#section-5",
+            "description": "Эти расчёты являются условной экономической моделью, а не измеренными показателями экономии времени аппарата LUMOS."
+          }
+        ],
+        "author_key": "oleksandr"
+      },
+      "en": {
+        "slug": "artificial-intelligence-lumos-diode-laser",
+        "title": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+        "seo": "LUMOS AI Diode Laser for Beauty Salons | LTS Market",
+        "description": "Discover how the integrated AI, dermatoscope and client CRM in the LUMOS diode laser can simplify workflows and help beauty professionals save time.",
+        "card_title": "Artificial intelligence in the LUMOS laser",
+        "home_card_title": "Artificial intelligence in the LUMOS laser",
+        "card_description": "How AI, dermatoscopic imaging and electronic client records can streamline everyday beauty salon operations.",
+        "category": "Technology and equipment",
+        "home_category": "Technology and equipment",
+        "articleSection": "Technology and equipment",
+        "date": "2026-12-08",
+        "modified": "2026-12-08",
+        "lead": "When a beauty salon invests in a professional diode laser, it purchases more than a piece of equipment. It invests in staff productivity, client experience and the organisation of everyday work.",
+        "intro_html": "<p>For years, developments in laser hair removal technology focused primarily on power, wavelengths, cooling performance and handpiece ergonomics.</p>\n<p>These characteristics remain important. However, modern equipment is increasingly capable of addressing another challenge: simplifying the operator's workflow.</p>\n<p>The <a href=\"/en/new/lumos/\">LUMOS diode laser</a>, <a href=\"/en/nowe.html\">available from LTS Market</a>, incorporates artificial intelligence designed to support professionals during skin and hair assessment and preliminary device configuration.</p>\n<p>The technology is integrated into the device rather than provided as a separate application.</p>",
+        "sections": [
+          [
+            "Key facts",
+            ""
+          ],
+          [
+            "Time is one of the most valuable resources in a beauty salon",
+            ""
+          ],
+          [
+            "How does artificial intelligence work in the LUMOS diode laser?",
+            ""
+          ],
+          [
+            "One minute in practice: the VELORA Studio demonstration",
+            ""
+          ],
+          [
+            "How much working time could a salon recover?",
+            ""
+          ],
+          [
+            "Electronic client records and CRM",
+            ""
+          ],
+          [
+            "Supporting the onboarding of new employees",
+            ""
+          ],
+          [
+            "More consistent workflows across multiple operators",
+            ""
+          ],
+          [
+            "Can artificial intelligence replace a laser hair removal specialist?",
+            ""
+          ],
+          [
+            "LUMOS offers more than artificial intelligence",
+            ""
+          ],
+          [
+            "Advanced technology requires professional technical support",
+            ""
+          ],
+          [
+            "The future of the beauty industry is already available",
+            ""
+          ],
+          [
+            "Frequently asked questions",
+            ""
+          ]
+        ],
+        "sections_html": [
+          [
+            "Key facts",
+            "<ul><li>LUMOS combines dermatoscopic imaging with AI-assisted image analysis.</li><li>The system recommends settings based on visible skin and hair characteristics.</li><li>A practical demonstration at VELORA Studio took approximately one minute from imaging to applying recommended settings.</li><li>Electronic client records support documentation and continuity between appointments.</li><li>Artificial intelligence assists trained professionals without replacing their judgement.</li></ul>"
+          ],
+          [
+            "Time is one of the most valuable resources in a beauty salon",
+            "<p>Every salon owner understands the importance of an organised appointment schedule.</p>\n<p>A few additional minutes spent navigating menus or completing repetitive technical tasks may appear insignificant during a single appointment. Across hundreds of appointments, however, those minutes accumulate.</p>\n<p>Modern equipment should help professionals reduce unnecessary administrative and technical work without compromising appropriate preparation.</p>\n<p>The AI-assisted workflow in LUMOS provides operators with suggested settings that can be reviewed and adjusted.</p>\n<p>This creates an opportunity to spend less time interacting with the device and more time communicating with the client.</p>"
+          ],
+          [
+            "How does artificial intelligence work in the LUMOS diode laser?",
+            "<p>The AI-assisted workflow consists of four main stages.</p>\n<h3>1. Dermatoscopic imaging</h3>\n<p>The specialist captures an enlarged image of the selected skin area using the dermatoscope.</p>\n<p>The image provides additional information about visible skin characteristics, hair pigmentation and thickness.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp\" alt=\"Dermatoscopic skin and hair image in the LUMOS interface before AI analysis.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Dermatoscopic skin and hair image in the LUMOS interface before AI analysis.</figcaption></figure><h3>2. AI-assisted image analysis</h3>\n<p>The integrated system analyses visible characteristics within the captured image.</p>\n<p>The operator does not need to transfer the image to a separate application or manually copy the results between systems.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-artificial-intelligence-analysis.webp\" alt=\"Skin and hair image analysis in the LUMOS AI system.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Skin and hair image analysis in the LUMOS AI system.</figcaption></figure><h3>3. Recommended settings</h3>\n<p>LUMOS presents suggested device settings based on the analysis.</p>\n<p>The specialist reviews these recommendations alongside the client's history, contraindications and current skin condition.</p>\n\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-ai-recommended-parameters.webp\" alt=\"LUMOS AI analysis results recommending 27 J and 5 Hz.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">LUMOS AI analysis results recommending 27 J and 5 Hz.</figcaption></figure><h3>4. Applying the settings</h3>\n<p>Once accepted, the recommended settings can be transferred to the main device interface.</p>\n<p>The trained operator remains responsible for the final configuration and the decision to begin treatment.</p>\n<figure><img class=\"blog-article__image\" src=\"/assets/img/blog/lumos-ai/lumos-treatment-configuration-interface.webp\" alt=\"Main LUMOS interface after applying recommendations: 27 J, 21 ms and 5 Hz.\" width=\"1672\" height=\"941\" loading=\"lazy\" decoding=\"async\"><figcaption class=\"blog-card__date\">Main LUMOS interface after applying recommendations: 27 J, 21 ms and 5 Hz.</figcaption></figure>"
+          ],
+          [
+            "One minute in practice: the VELORA Studio demonstration",
+            "<p>On 8 December 2026, VELORA Studio in Wrocław published a practical demonstration of the AI functionality available in its LUMOS diode laser, supplied by LTS Market.</p>\n<p>The demonstration involved examining the skin and hair on a man's arm.</p>\n<p>Approximately 60 seconds elapsed between capturing the dermatoscopic image and applying the recommended settings.</p>\n<p>This provides salon owners with a practical example of the technology in operation rather than simply a description of its capabilities.</p>\n<p>The measured time applies only to imaging, analysis and preliminary configuration. It does not include the entire consultation, client assessment or treatment.</p>\n<p>Read the original demonstration: <a href=\"https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/\">How VELORA Studio uses artificial intelligence in laser hair removal</a>.</p>"
+          ],
+          [
+            "How much working time could a salon recover?",
+            "<p>Consider a hypothetical salon performing 10 treatments per day over 22 working days each month.</p>\n<div class=\"blog-table-wrap\"><table><thead><tr><th scope=\"col\">Time saved per appointment</th><th scope=\"col\">Daily</th><th scope=\"col\">Monthly</th><th scope=\"col\">Annually</th></tr></thead><tbody><tr><td>1 minute</td><td>10 min</td><td>3 h 40 min</td><td>44 h</td></tr><tr><td>2 minutes</td><td>20 min</td><td>7 h 20 min</td><td>88 h</td></tr><tr><td>3 minutes</td><td>30 min</td><td>11 h</td><td>132 h</td></tr><tr><td>5 minutes</td><td>50 min</td><td>18 h 20 min</td><td>220 h</td></tr></tbody></table></div>\n<p>These figures represent an illustrative business model, not measured time savings achieved by LUMOS.</p>\n<p>At an assumed labour cost of PLN 80 per hour, recovering 132 working hours would represent an organisational value of PLN 10,560 annually.</p>\n<p>This does not guarantee additional revenue or reduced payroll expenditure. It illustrates the potential value of reducing repetitive work.</p>\n<p>Recovered time could support client consultations, customer service, operational tasks or additional appointments where scheduling permits.</p>"
+          ],
+          [
+            "Electronic client records and CRM",
+            "<p>As a salon grows, managing client information becomes increasingly important.</p>\n<p>LUMOS supports electronic client documentation, including the storage of dermatoscopic images in client records.</p>\n<p>During subsequent appointments, professionals can review earlier images and consider changes in the appearance of hair throughout a treatment course.</p>\n<p>This is particularly useful in salons employing several specialists.</p>\n<p>Organised documentation supports continuity when different trained staff members attend to the same client.</p>\n<p>Personal information must be processed in accordance with GDPR, appropriate access controls and applicable data retention requirements.</p>"
+          ],
+          [
+            "Supporting the onboarding of new employees",
+            "<p>Expanding a salon often means recruiting additional professionals.</p>\n<p>Each employee must become familiar with the equipment, its interface, operating principles and safety requirements.</p>\n<p>AI-assisted recommendations can help trained staff become familiar with the device's workflow and develop a structured approach to preliminary configuration.</p>\n<p>Artificial intelligence does not replace professional training, nor does it qualify an untrained person to perform laser treatments independently.</p>\n<p>Its value lies in supporting appropriately trained professionals.</p>"
+          ],
+          [
+            "More consistent workflows across multiple operators",
+            "<p>A salon should aim to provide a consistent standard of service regardless of which specialist attends to a client.</p>\n<p>A shared assessment workflow, a consistent interface and organised documentation can support internal operating procedures.</p>\n<p>The purpose is not to apply identical settings to every client.</p>\n<p>It is to establish a consistent process for preparing individually configured treatments.</p>\n<p>This distinction is particularly important for growing businesses and salon owners planning additional locations.</p>"
+          ],
+          [
+            "Can artificial intelligence replace a laser hair removal specialist?",
+            "<p>No.</p>\n<p>AI can assist with image analysis and recommend settings, but it cannot independently conduct a complete consultation, identify every contraindication or replace professional observation of a client's response.</p>\n<p>An image alone is also insufficient for a complete assessment of Fitzpatrick skin phototype.</p>\n<p>The trained specialist remains responsible for client assessment, final parameter selection and treatment delivery.</p>\n<p>The most valuable role of artificial intelligence is to complement professional expertise.</p>"
+          ],
+          [
+            "LUMOS offers more than artificial intelligence",
+            "<p>The device combines several technological features:</p>\n<ul><li>four wavelengths;</li><li>ICE Flow cooling;</li><li>FAC optics;</li><li>a dermatoscope;</li><li>AI-assisted image analysis;</li><li>recommended device settings;</li><li>electronic client documentation.</li></ul>\n<p>Together, these features make LUMOS both a professional diode laser and a tool that can support the organisation of modern salon operations.</p>"
+          ],
+          [
+            "Advanced technology requires professional technical support",
+            "<p>Sophisticated software does not eliminate the need for equipment maintenance.</p>\n<p>Cooling systems, filters, optical components and laser modules remain essential to correct device operation.</p>\n<p>LTS Market works with Laser Tech Service to provide technical support, warranty and post-warranty servicing in accordance with the applicable purchase terms.</p>\n<p>For a salon owner, access to professional servicing is an important part of the equipment investment.</p>\n<p>Learn more: <a href=\"https://lasertechservice.pl/\">Laser Tech Service – professional aesthetic laser servicing</a>.</p>"
+          ],
+          [
+            "The future of the beauty industry is already available",
+            "<p>Artificial intelligence in laser hair removal equipment was once considered a distant technological possibility.</p>\n<p>Today, beauty professionals can use it in their everyday work.</p>\n<p>The value of technology should not be judged by the number of fashionable terms appearing in promotional materials. It should be judged by the problems it helps businesses solve.</p>\n<p>Can it reduce repetitive work? Can it improve documentation? Can it support trained staff? Can it create more time for clients?</p>\n<p>LUMOS demonstrates how contemporary diode laser technology can address these operational needs.</p>\n<p>At LTS Market, we believe professional equipment should evolve alongside the businesses that use it.</p>"
+          ],
+          [
+            "Frequently asked questions",
+            "<h3>Does the LUMOS diode laser have integrated AI?</h3>\n<p>Yes. LUMOS incorporates AI-assisted skin and hair image analysis and a function that recommends device settings.</p>\n<h3>How long does the AI analysis take?</h3>\n<p>During the VELORA Studio demonstration, imaging, analysis and application of the recommended settings took approximately one minute.</p>\n<h3>Does AI reduce the duration of the entire treatment?</h3>\n<p>It can streamline preliminary assessment and device configuration. Total treatment duration depends on several individual factors.</p>\n<h3>Can the operator adjust AI-recommended settings?</h3>\n<p>Yes. The trained specialist remains responsible for the final settings.</p>\n<h3>Does LUMOS support electronic client records?</h3>\n<p>Yes. The device supports electronic documentation and storage of dermatoscopic images.</p>\n<h3>Can AI help train new employees?</h3>\n<p>It can support familiarisation with the device interface and workflow but does not replace professional training.</p>\n<h3>Does AI guarantee treatment safety and effectiveness?</h3>\n<p>No. Safety and effectiveness also depend on client assessment, settings, operator expertise and the technical condition of the equipment.</p>\n<h3>Does LUMOS require regular maintenance?</h3>\n<p>Yes. AI functionality does not remove the need for maintenance according to manufacturer recommendations.</p>\n<h3>Is LUMOS available through <a href=\"/en/leasing.html\">leasing</a>?</h3>\n<p>Yes. LTS Market offers leasing options for new equipment, subject to applicable financing terms.</p>\n<h3>Where can I buy the LUMOS AI diode laser?</h3>\n<p>LUMOS is available from LTS Market in Poland.</p>"
+          ]
+        ],
+        "faq_schema": [
+          [
+            "Does the LUMOS diode laser have integrated AI?",
+            "Yes. LUMOS incorporates AI-assisted skin and hair image analysis and a function that recommends device settings."
+          ],
+          [
+            "How long does the AI analysis take?",
+            "During the VELORA Studio demonstration, imaging, analysis and application of the recommended settings took approximately one minute."
+          ],
+          [
+            "Does AI reduce the duration of the entire treatment?",
+            "It can streamline preliminary assessment and device configuration. Total treatment duration depends on several individual factors."
+          ],
+          [
+            "Can the operator adjust AI-recommended settings?",
+            "Yes. The trained specialist remains responsible for the final settings."
+          ],
+          [
+            "Does LUMOS support electronic client records?",
+            "Yes. The device supports electronic documentation and storage of dermatoscopic images."
+          ],
+          [
+            "Can AI help train new employees?",
+            "It can support familiarisation with the device interface and workflow but does not replace professional training."
+          ],
+          [
+            "Does AI guarantee treatment safety and effectiveness?",
+            "No. Safety and effectiveness also depend on client assessment, settings, operator expertise and the technical condition of the equipment."
+          ],
+          [
+            "Does LUMOS require regular maintenance?",
+            "Yes. AI functionality does not remove the need for maintenance according to manufacturer recommendations."
+          ],
+          [
+            "Is LUMOS available through leasing?",
+            "Yes. LTS Market offers leasing options for new equipment, subject to applicable financing terms."
+          ],
+          [
+            "Where can I buy the LUMOS AI diode laser?",
+            "LUMOS is available from LTS Market in Poland."
+          ]
+        ],
+        "context_links_only": true,
+        "social_image": "/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+        "image_alt": "Dermatoscopic skin and hair image in the LUMOS interface before AI analysis.",
+        "image_width": 1672,
+        "image_height": 941,
+        "standard_cta": {
+          "title": "Discover the LUMOS diode laser",
+          "description": "<a href=\"/en/kontakt.html\">Contact the LTS Market team</a> to learn more about the equipment, professional training and available financing options.",
+          "include_links_in_markdown": true,
+          "buttons": [
+            {
+              "label": "Discover the LUMOS diode laser",
+              "url": "/en/new/lumos/"
+            }
+          ]
+        },
+        "about": [
+          {
+            "@type": "Thing",
+            "name": "Artificial Intelligence"
+          },
+          {
+            "@type": "Thing",
+            "name": "Dermatoscopy"
+          },
+          {
+            "@type": "Thing",
+            "name": "Diode Laser"
+          },
+          {
+            "@type": "Thing",
+            "name": "Laser Hair Removal"
+          },
+          {
+            "@type": "Thing",
+            "name": "CRM"
+          },
+          {
+            "@id": "https://ltsmarket.pl/en/new/lumos/#product"
+          }
+        ],
+        "mentions": [
+          {
+            "@type": "Organization",
+            "name": "VELORA Studio",
+            "url": "https://velora-studio.pl/"
+          },
+          {
+            "@type": "Organization",
+            "name": "Laser Tech Service",
+            "url": "https://lasertechservice.pl/"
+          },
+          {
+            "@type": "Country",
+            "name": "Poland"
+          },
+          {
+            "@type": "City",
+            "name": "Wrocław"
+          }
+        ],
+        "citation": {
+          "@type": "BlogPosting",
+          "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+        },
+        "hasPart": [
+          {
+            "@type": "CreativeWork",
+            "name": "One minute in practice: the VELORA Studio demonstration",
+            "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/#section-4",
+            "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+            "description": "Result of the specific VELORA Studio demonstration: approximately 60 seconds from imaging to applying recommended settings."
+          },
+          {
+            "@type": "CreativeWork",
+            "name": "How much working time could a salon recover?",
+            "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/#section-5",
+            "description": "These figures represent an illustrative business model, not measured time savings achieved by LUMOS."
+          }
+        ],
+        "author_key": "oleksandr"
       }
     }
   ]

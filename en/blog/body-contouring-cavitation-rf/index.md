@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitac
 
 LTS Market Blog
 
-Dmytro Zaitsev — CEO, founder and lead technical specialist
+18.09.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
 
 Body contouring is an area to consider when developing a beauty salon in Poland. Equipment combining ultrasonic cavitation and RF skin tightening can support a service focused on body contours and skin appearance. The starting point is matching the technology to each client and the intended use of the particular device.
 

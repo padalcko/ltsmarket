@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/safe-tattoo-remova
 
 Blog LTS Market
 
-Dmytro Zaitsev — CEO, założyciel i główny specjalista techniczny
+18.09.2026 · Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
 
 Usunięcie tatuażu wymaga rozsądnego wyboru metody i indywidualnej oceny skóry. Laser Nd:YAG może skutecznie rozjaśniać wybrane pigmenty, ale sam typ urządzenia nie gwarantuje bezpieczeństwa ani pełnego usunięcia wzoru. Wyjaśniamy, co warto wiedzieć przed zabiegiem i zakupem sprzętu do gabinetu w Polsce.
 

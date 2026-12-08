@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/depilacja-laserowa-jako-bizn
 
 LTS Market Blog
 
-Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
+18.09.2026 · Sofiia Shcherbakova — Client Manager
 
 Autumn can be a quiet starting point: time to prepare your treatment room, learn how to use your equipment and welcome your first clients. If you are planning a laser hair removal business in Poland, start with a practical plan before choosing a particular laser.
 

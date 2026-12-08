@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/how-to-open-a-beau
 
 Blog LTS Market
 
-26.11.2026 · Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
+26.11.2026 · Sofiia Shcherbakova — Menedżer ds. obsługi klienta
 
 Otwarcie gabinetu kosmetologicznego w Polsce wymaga przygotowania biznesplanu, rejestracji działalności gospodarczej, wyboru odpowiedniego lokalu, spełnienia wymagań higienicznych oraz zakupu wyposażenia dostosowanego do planowanych zabiegów.
 

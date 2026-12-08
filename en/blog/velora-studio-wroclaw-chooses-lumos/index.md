@@ -28,13 +28,9 @@ At LTS Market, every equipment sale represents more than a commercial transactio
 
 ![VELORA laser hair removal room with LUMOS device](https://ltsmarket.pl/assets/img/blog/velora-studio-lumos.webp)
 
-
 ![VELORA Studio treatment room interior](https://ltsmarket.pl/assets/img/blog/velora-studio-treatment-room.webp)
 
-
 ![VELORA Studio waiting area in Wrocław](https://ltsmarket.pl/assets/img/blog/velora-studio-reception.webp)
-
-
 
 ## VELORA Studio: a philosophy we share
 

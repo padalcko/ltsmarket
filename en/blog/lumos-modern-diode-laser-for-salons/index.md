@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/lumos-nowoczesny-laser-diodo
 
 LTS Market Blog
 
-Sofiia Shcherbakova — Client Manager
+18.09.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
 
 ![Lumos — Front view](https://ltsmarket.pl/assets/img/lumos/lumos-front-800.webp)
 

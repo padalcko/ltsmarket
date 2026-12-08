@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/zakup-uzywanego-lasera-diagn
 
 LTS Market Blog
 
-17.11.2026 · Dmytro Zaitsev — CEO, founder and lead technical specialist
+17.11.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
 
 Purchasing an aesthetic laser is a significant investment for any beauty salon or aesthetic clinic. Whether you are opening a new business or expanding an existing treatment portfolio, choosing the right equipment affects treatment quality, operating costs and client safety.
 

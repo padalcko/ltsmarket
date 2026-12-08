@@ -12,7 +12,13 @@ LTS Market
 
 Practical guides to beauty equipment, financing and running a salon in Poland.
 
-Beauty technologies2026-12-03
+Technology and equipment2026-12-08Oleksandr Padalko
+
+## [Artificial intelligence in the LUMOS laser](https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/)
+
+How AI, dermatoscopic imaging and electronic client records can streamline everyday beauty salon operations.
+
+Beauty technologies2026-12-03Oleksandr Padalko
 
 ## [Lasers for Scar Treatment: Technologies, Devices and Equipment Selection](https://ltsmarket.pl/en/blog/lasers-for-scar-treatment/)
 
@@ -24,14 +30,8 @@ Partnerships2026-12-01LTS Market Team
 
 Congratulations to VELORA Studio in Wrocław on their new LUMOS diode laser. Advanced technology, professional expertise and shared values.
 
-Calculators2026-11-26
+Calculators2026-11-26Sofiia Shcherbakova
 
 ## [How to Open an Aesthetic Beauty Business in Poland in 2027](https://ltsmarket.pl/en/blog/how-to-open-a-beauty-clinic-in-poland/)
 
 A practical guide to starting a beauty business in Poland, including regulations, startup costs, financing options and interactive profitability calculators.
-
-LTS Market Blog2026-11-26
-
-## [How to Buy a Used Hair Removal Laser Without Getting Scammed: Shot Counters, Counterfeits and Hidden Faults](https://ltsmarket.pl/en/blog/how-to-buy-a-used-hair-removal-laser-safely/)
-
-Learn how to check a used hair removal laser before buying. Shot counters, counterfeit devices, hidden faults, professional inspection and warranty.

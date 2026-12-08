@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/lasers-for-scar-tr
 
 Blog LTS Market
 
-Redakcja LTS Market | 3 grudnia 2026
+Oleksandr Padalko | 3 grudnia 2026
 
 Blizna jest zapisem procesu gojenia. Jej struktura, kolor, elastyczność i głębokość zależą od rodzaju uszkodzenia oraz sposobu, w jaki organizm odbudował tkankę. Dla specjalisty oznacza to jedno: dwie pozornie podobne blizny mogą wymagać zupełnie innego podejścia.
 

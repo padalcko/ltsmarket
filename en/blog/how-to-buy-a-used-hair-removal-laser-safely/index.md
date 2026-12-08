@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-d
 
 LTS Market Blog
 
-26.11.2026 · Dmytro Zaitsev — CEO, founder and lead technical specialist
+26.11.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
 
 Buying a used hair removal laser does not require you to be an engineer, understand electronics or know how a laser handpiece is built. One of the most reliable ways to reduce the risk of a bad purchase is to have the equipment assessed by specialists who repair and maintain aesthetic lasers before you hand over your money. However, even when a seller demonstrates a low shot count, original documentation and a functioning device, there are important details every salon owner should understand.
 

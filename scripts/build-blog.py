@@ -59,6 +59,12 @@ def page_posts(page):
     return list(reversed(list(enumerate(POSTS, 1))))[(page - 1) * PAGE_SIZE:page * PAGE_SIZE]
 
 
+def author_name(entry, lang):
+    if entry.get('author_key'):
+        return AUTHORS[entry['author_key']][lang][0]
+    return entry.get('author_display', entry.get('author', ''))
+
+
 def reading_text(entry):
     rendered = entry.get('sections_html')
     if isinstance(rendered, list):
@@ -86,6 +92,9 @@ def build(lang, article, page=1):
     d = {**DATA[lang], **(POSTS[article - 1][lang] if article else {})}
     if article and d.get('author_key'):
         d['author'], d['author_title'] = AUTHORS[d['author_key']][lang]
+        d.update(author_type='Person', author_schema_name=d['author'],
+                 author_meta=d['author'], author_display=d['author'])
+        d.pop('author_url', None)
     source = (ROOT / (prefix(lang).strip('/') + '/leasing.html').lstrip('/')).read_text()
     head, rest = source.split('  <body>', 1)
     main_match = re.search(r'<main\b[^>]*\bid="main-content"[^>]*>.*?</main>', rest, flags=re.S)
@@ -134,7 +143,7 @@ def build(lang, article, page=1):
         if d.get('author_meta'):
             head = head.replace('</head>', '<meta name="author" content="'+escape(d['author_meta'], quote=True)+'">\n</head>', 1)
         schema.update(headline=d['title'],mainEntityOfPage=DOMAIN+route(lang,article))
-        for key in ('articleSection', 'keywords', 'about', 'mentions'):
+        for key in ('articleSection', 'keywords', 'about', 'mentions', 'citation', 'hasPart'):
             if d.get(key): schema[key] = d[key]
         if not d.get('no_social_image'): schema['image']=DOMAIN+(social_image or '/assets/img/hero-lts-market.jpg')
         if d.get('modified'): schema['dateModified']=d['modified']
@@ -225,7 +234,8 @@ def build(lang, article, page=1):
             reading = LABELS[lang]['minutes'].format(n=max(1, math.ceil(words / 200)))
             category = entry.get('category', d['blog'])
             date = f'<time class="blog-card__date" datetime="{escape(entry["date"], quote=True)}">{escape(entry["date"])}</time>' if entry.get('date') else ''
-            card_author = f'<span class="blog-card__date">{escape(entry["card_author"])}</span>' if entry.get('card_author') else ''
+            name = author_name(entry, lang)
+            card_author = f'<span class="blog-card__date">{escape(name)}</span>' if name else ''
             card_style = ' style="display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden"' if entry.get('card_clamp') else ''
             cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{escape(category)}</span>{date}{card_author}</div><h2{card_style}><a href="{route(lang,i)}">{escape(entry.get("card_title", entry["title"]))}</a></h2><p class="blog-card__description">{escape(entry.get("card_description", entry["description"]))}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{route(lang,i)}" aria-label="{escape(d["read"]+": "+entry.get("card_title", entry["title"]), quote=True)}">{d["read"]} <span aria-hidden="true">→</span></a></footer></article>')
         pagination = ''
@@ -280,10 +290,12 @@ if not args.article_only:
             title = entry.get('home_card_title', entry.get('card_title', entry['title']))
             url = route(lang, index + 1)
             published = date.fromisoformat(entry['date'])
-            category = escape(DATA[lang]['blog'])
+            category = escape(entry.get('home_category', DATA[lang]['blog']))
+            name = author_name(entry, lang)
+            card_author = f'<span class="blog-card__date">{escape(name)}</span>' if name else ''
             description = escape(entry.get('card_description', entry['description']))
             read = DATA[lang]['read']
-            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{published.isoformat()}">{published:%d.%m.%Y}</time></div><h3><a href="{url}">{escape(title)}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + title, quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
+            cards.append(f'<article class="blog-card"><div class="blog-card__meta"><span class="blog-card__category">{category}</span><time class="blog-card__date" datetime="{published.isoformat()}">{published:%d.%m.%Y}</time>{card_author}</div><h3><a href="{url}">{escape(title)}</a></h3><p class="blog-card__description">{description}</p><footer class="blog-card__footer"><span class="blog-card__reading">{reading}</span><a class="blog-card__link" href="{url}" aria-label="{escape(read + ": " + title, quote=True)}">{read} <span aria-hidden="true">→</span></a></footer></article>')
         pattern = r'(<section class="home-info-section home-blog home-blog--light" id="latest-articles">.*?<div class="blog-grid">).*?(</div><div class="section-action">)'
         updated, count = re.subn(pattern, lambda match: match[1] + ''.join(cards) + match[2], source, count=1, flags=re.S)
         if count != 1:

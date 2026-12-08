@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/how-to-buy-a-used-
 
 Blog LTS Market
 
-26.11.2026 · Dmytro Zaitsev — CEO, założyciel i główny specjalista techniczny
+26.11.2026 · Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
 
 Kupując używany laser do depilacji, nie trzeba być inżynierem, znać się na elektronice ani rozumieć budowy głowicy laserowej. Najskuteczniejszym sposobem ograniczenia ryzyka nietrafionego zakupu jest powierzenie oceny urządzenia specjalistom zajmującym się jego naprawą i serwisowaniem, jeszcze przed przekazaniem pieniędzy. Jednak nawet jeśli sprzedawca pokazuje niewielką liczbę impulsów, oryginalne dokumenty i działające urządzenie, istnieją kwestie, o których powinien wiedzieć każdy właściciel salonu kosmetologicznego.
 

@@ -10,7 +10,7 @@ Inne wersje językowe: [English](https://ltsmarket.pl/en/blog/body-contouring-ca
 
 Blog LTS Market
 
-Dmytro Zaitsev — CEO, założyciel i główny specjalista techniczny
+18.09.2026 · Oleksandr Padalko — Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI.
 
 Modelowanie sylwetki to obszar, który warto rozważyć przy rozwijaniu oferty salonu kosmetycznego w Polsce. Urządzenia łączące kawitację ultradźwiękową i lifting RF pozwalają planować pielęgnację ukierunkowaną na kontur ciała oraz wygląd skóry. Kluczem jest dobór technologii do potrzeb klienta i możliwości konkretnego aparatu.
 

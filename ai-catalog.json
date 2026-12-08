@@ -21,7 +21,7 @@
         "ru": "https://ltsmarket.pl/ru/",
         "x-default": "https://ltsmarket.pl/"
       },
-      "contentSha256": "0cf85d59338d57f6196cb414e747db6a72b0bab5b399323e1b710daa7bf663f6",
+      "contentSha256": "218894aa3cf330c77b6c74c421aa9e279bba99db7c319eafeab6c31a0bbead0e",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -145,7 +145,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/",
         "x-default": "https://ltsmarket.pl/blog/"
       },
-      "contentSha256": "6f8ef8a5c294cfaa271adba0bc1e63246ecb87a6d65c8a00b3e4fd336351d05c",
+      "contentSha256": "6790dfdb0de9f8baa4b1b84422430e1435f24779bf57da1ff6c1261ba7567b18",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -164,6 +164,11 @@
           "blogPost": [
             {
               "@type": "BlogPosting",
+              "headline": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+              "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/"
+            },
+            {
+              "@type": "BlogPosting",
               "headline": "Lasery do redukcji blizn. Technologie, urządzenia i wybór sprzętu do kliniki",
               "url": "https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/"
             },
@@ -176,11 +181,6 @@
               "@type": "BlogPosting",
               "headline": "Jak otworzyć gabinet kosmetologiczny w Polsce w 2027 roku? Kompletny poradnik",
               "url": "https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/"
-            },
-            {
-              "@type": "BlogPosting",
-              "headline": "Jak kupić używany laser do depilacji i nie dać się oszukać? Liczniki impulsów, podróbki i ukryte usterki",
-              "url": "https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-depilacji-bez-ryzyka/"
             }
           ]
         },
@@ -294,7 +294,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/bezopasnoe-udalenie-tatu-lazer-nd-yag/",
         "x-default": "https://ltsmarket.pl/blog/bezpieczne-usuwanie-tatuazu-laser-nd-yag/"
       },
-      "contentSha256": "2491b557d4f73843caed38cee56ec13a965f9506f0666c3d8d95fba3f824aace",
+      "contentSha256": "a97f50491d6fec4e7ea6067fd38c07c306d0b52aafff2a1544f1ca6a32fd38bd",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -314,11 +314,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/blog/bezpieczne-usuwanie-tatuazu-laser-nd-yag/",
           "image": "https://ltsmarket.pl/assets/img/blog/ndyg-tatoo-article-clean.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -366,7 +367,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyaciya-kak-biznes/",
         "x-default": "https://ltsmarket.pl/blog/depilacja-laserowa-jako-biznes/"
       },
-      "contentSha256": "164a50838a6c216cb601dc513efbaf4cf330f2f374668c30539a851547f57e93",
+      "contentSha256": "522633c5f853c966697f7ba15f078098ed8dbcd20d0bde00725965adf2cc17da",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -386,11 +387,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/blog/depilacja-laserowa-jako-biznes/",
           "image": "https://ltsmarket.pl/assets/img/hero-lts-market.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Oleksandr Padalko",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "Menedżer ds. obsługi klienta"
           }
         },
         {
@@ -438,7 +440,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/dermatoskop-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/dermatoskop-w-epilacji-laserowej/"
       },
-      "contentSha256": "012b55c1aadc04305c656e7b2f2d2e6ffb6910a9cef5ea98afb5fa713d0c0810",
+      "contentSha256": "f26f6109cdc675f643dde0cb8d330e0753318341dfd5ae682f1a4b8d042b5605",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -461,9 +463,9 @@
           "datePublished": "2026-11-20",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -511,7 +513,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury/",
         "x-default": "https://ltsmarket.pl/blog/epilacja-laserowa-ipl-bbl-zabiegi-laczone/"
       },
-      "contentSha256": "2373f8ffa858c05837125365ac6a1808a12fbb3b87f2191c8b79c695d31b2644",
+      "contentSha256": "7054889a2f5225e01db864fc98ffdea9dfd296a966a39cd828e4e49bf82cf058",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -534,9 +536,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -584,7 +586,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyatsii-bez-riska/",
         "x-default": "https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-depilacji-bez-ryzyka/"
       },
-      "contentSha256": "753e6c5fc11eb0a7a1011ca9ffff992e9da9a726cd632f9477f2066a7e6a9d4d",
+      "contentSha256": "c4b1aea3a2bccd940000aabb137a0189188402fec3a01046e1afb8a4d59fc614",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -619,9 +621,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -669,7 +671,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/",
         "x-default": "https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/"
       },
-      "contentSha256": "879e96accddc48fd32bcaf09dc4738a72ce1121a15c0a939ca70aa0497cb0a0e",
+      "contentSha256": "625b177d02b51482c7176588306496bf772d58d3e2639cc5b1d8479efb5d13ca",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -702,9 +704,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Oleksandr Padalko",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "Menedżer ds. obsługi klienta"
           }
         },
         {
@@ -854,7 +856,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazery-dlya-korrektsii-rubtsov/",
         "x-default": "https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/"
       },
-      "contentSha256": "8a27ffce792723cc5f6d78bca24931514eb26921da5081d55d6c2118d535e338",
+      "contentSha256": "61aa92c34aa5e02f7e34e31d292bf2c38dffe0831a49062d6040538c23c2ca13",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -937,9 +939,10 @@
           "dateModified": "2026-12-03",
           "datePublished": "2026-12-03",
           "author": {
-            "@type": "Organization",
-            "name": "LTS Market",
-            "url": "https://ltsmarket.pl/"
+            "@type": "Person",
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1065,7 +1068,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/mnogovolnovye-lazery-dlya-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/lasery-wielofalowe-do-epilacji/"
       },
-      "contentSha256": "bf55e2c95b3b86c0ba1c1e2a6d004c14fd845ca4144bcd106da60158436fadac",
+      "contentSha256": "b45a15446d8d5dd5bc58215c1e887efcd39b029c98e3041e381e496ec946be5e",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1088,9 +1091,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1138,7 +1141,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/",
         "x-default": "https://ltsmarket.pl/blog/lumos-nowoczesny-laser-diodowy-dla-salonu/"
       },
-      "contentSha256": "9f40d02a69bdd51259b14c42a49862a7d99f909be0d8249a6cb83253be6d620e",
+      "contentSha256": "74a966f4f50c45f6003c3527c9854bd5c5e24241bcfac435abaef054dc4eacee",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1158,11 +1161,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/blog/lumos-nowoczesny-laser-diodowy-dla-salonu/",
           "image": "https://ltsmarket.pl/assets/img/lumos/lumos-front-800.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Sofiia Shcherbakova",
-            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
-            "jobTitle": "Menedżer ds. obsługi klienta"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1210,7 +1214,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-ice-flow-fac/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-ice-flow-fac/"
       },
-      "contentSha256": "ef70cf0ea0e05a6f68e68b46d2962fa6d751898a8b48f8613b411054bfd86504",
+      "contentSha256": "5bfce30d07a68b0f0aa0690a6060cd47ebe84e7174a14ae0d0f4f955f12c80a0",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1233,9 +1237,9 @@
           "datePublished": "2026-11-19",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1283,7 +1287,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-optika-fac-okhlazhdenie/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodzenie-epilacja/"
       },
-      "contentSha256": "40f5f32563837facd1698b9f5132f8e28a504d68eb151a58bc5416691d4c47cf",
+      "contentSha256": "818777b82fb6e9a0cae4f56dbaea54fb38e2779474ae3ac261b0ee67b888aca3",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1306,9 +1310,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1356,7 +1360,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/modelirovanie-figury-kavitaciya-rf/",
         "x-default": "https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitacja-rf/"
       },
-      "contentSha256": "9c95658f9aba7dbb4b7eb7621b7208850c77ad94b026ce201a379f836d44cb61",
+      "contentSha256": "9af33cf8dcf8cf9dca8432dde0b91c4faf5a6de992896613576685dcf7b7e12c",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1376,11 +1380,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitacja-rf/",
           "image": "https://ltsmarket.pl/assets/img/blog/rf-article.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1416,6 +1421,230 @@
       ]
     },
     {
+      "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+      "markdownUrl": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/index.md",
+      "language": "pl",
+      "type": "articles",
+      "title": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+      "description": "Jak sztuczna inteligencja w laserze LUMOS usprawnia pracę specjalistów depilacji laserowej? Dermatoskop, dobór parametrów, CRM i korzyści dla salonów beauty.",
+      "languageAlternates": {
+        "pl": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+        "en": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+        "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+        "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/"
+      },
+      "contentSha256": "973922a5c92084e1c311e5c28c03e5a081c1bd4408502f10d46a5d9a8280e3af",
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/#article",
+          "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+          "name": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+          "description": "Jak sztuczna inteligencja w laserze LUMOS usprawnia pracę specjalistów depilacji laserowej? Dermatoskop, dobór parametrów, CRM i korzyści dla salonów beauty.",
+          "inLanguage": "pl",
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://ltsmarket.pl/#organization",
+            "name": "LTS Market",
+            "url": "https://ltsmarket.pl/"
+          },
+          "headline": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+          "mainEntityOfPage": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+          "articleSection": "Technologie i wyposażenie",
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "Artificial Intelligence"
+            },
+            {
+              "@type": "Thing",
+              "name": "Dermatoscopy"
+            },
+            {
+              "@type": "Thing",
+              "name": "Diode Laser"
+            },
+            {
+              "@type": "Thing",
+              "name": "Laser Hair Removal"
+            },
+            {
+              "@type": "Thing",
+              "name": "CRM"
+            },
+            {
+              "@id": "https://ltsmarket.pl/nowe/lumos/#product"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Organization",
+              "name": "VELORA Studio",
+              "url": "https://velora-studio.pl/"
+            },
+            {
+              "@type": "Organization",
+              "name": "Laser Tech Service",
+              "url": "https://lasertechservice.pl/"
+            },
+            {
+              "@type": "Country",
+              "name": "Poland"
+            },
+            {
+              "@type": "City",
+              "name": "Wrocław"
+            }
+          ],
+          "citation": {
+            "@type": "BlogPosting",
+            "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+          },
+          "hasPart": [
+            {
+              "@type": "CreativeWork",
+              "name": "Jedna minuta w praktyce. Doświadczenie VELORA Studio",
+              "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/#section-4",
+              "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+              "description": "Wynik konkretnego testu VELORA Studio: około 60 sekund od wykonania zdjęcia do zastosowania rekomendowanych ustawień."
+            },
+            {
+              "@type": "CreativeWork",
+              "name": "Ile czasu może zaoszczędzić salon?",
+              "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/#section-5",
+              "description": "Są to obliczenia modelowe, a nie wyniki pomiaru oszczędności czasu urządzenia LUMOS."
+            }
+          ],
+          "image": "https://ltsmarket.pl/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+          "dateModified": "2026-12-08",
+          "datePublished": "2026-12-08",
+          "author": {
+            "@type": "Person",
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Strona główna",
+              "item": {
+                "@id": "https://ltsmarket.pl/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Blog LTS Market",
+              "item": {
+                "@id": "https://ltsmarket.pl/blog/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Sztuczna inteligencja w depilacji laserowej. Jak LUMOS zmienia codzienną pracę salonów beauty?",
+              "item": {
+                "@id": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Czy laser LUMOS posiada zintegrowaną sztuczną inteligencję?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. Urządzenie wykorzystuje analizę obrazu skóry i owłosienia wspomaganą AI oraz funkcję rekomendowania ustawień."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Ile trwa analiza AI w laserze LUMOS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "W praktycznym teście VELORA Studio analiza wraz z wykonaniem zdjęcia i zastosowaniem rekomendacji zajęła około jednej minuty."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy AI skraca czas całego zabiegu depilacji laserowej?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Może usprawnić etap analizy i konfiguracji urządzenia. Czas całego zabiegu zależy od obszaru ciała, przygotowania klienta oraz innych czynników."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy specjalista może zmienić rekomendowane parametry?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. Ostateczne ustawienia zatwierdza odpowiednio przygotowany operator urządzenia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy LUMOS posiada elektroniczną kartę klienta?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. System umożliwia prowadzenie elektronicznej dokumentacji i przechowywanie zdjęć dermatoskopowych."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy sztuczna inteligencja ułatwia szkolenie pracowników?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Może wspierać naukę obsługi interfejsu i organizację pracy, ale nie zastępuje profesjonalnego szkolenia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy AI gwarantuje bezpieczeństwo i skuteczność depilacji?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Nie. Bezpieczeństwo i skuteczność zależą również od kwalifikacji klienta, parametrów, doświadczenia specjalisty oraz stanu technicznego urządzenia."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy laser LUMOS wymaga regularnego serwisowania?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. Urządzenie należy konserwować zgodnie z zaleceniami producenta, niezależnie od zastosowanych funkcji AI."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Czy LUMOS można kupić w leasingu?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Tak. LTS Market oferuje możliwość finansowania nowych urządzeń w ramach leasingu, zgodnie z warunkami finansowania."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Gdzie można kupić laser diodowy LUMOS z AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Urządzenie jest dostępne w ofercie LTS Market na terenie Polski."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "url": "https://ltsmarket.pl/blog/sztuczna-inteligencja-w-epilacji-laserowej/",
       "markdownUrl": "https://ltsmarket.pl/blog/sztuczna-inteligencja-w-epilacji-laserowej/index.md",
       "language": "pl",
@@ -1428,7 +1657,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-w-epilacji-laserowej/"
       },
-      "contentSha256": "8034c48b855bfdb10bb24233945dfc317efb66d1d3094aee74c16c099325cf7e",
+      "contentSha256": "b070493190e0d5a2ee0a0c408890728877dd0d878676e0933564f1c07e5d65ff",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1451,9 +1680,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1574,7 +1803,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/velora-studio-vrotslav-lazer-lumos/",
         "x-default": "https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/"
       },
-      "contentSha256": "696cb5a6af57fb840d23aacc2a03f4dd358b997c019516adaed8a223a28c4b23",
+      "contentSha256": "c856bab138e12b8b8b15603770361026d08aaa154b27d42e0e0b154852c4cedf",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1676,7 +1905,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/pokupka-bu-lazera-diagnostika/",
         "x-default": "https://ltsmarket.pl/blog/zakup-uzywanego-lasera-diagnostyka/"
       },
-      "contentSha256": "404d2a57089fd2ac1c45481e02837d8a5934eb613010bfb1b85449a0aba74cd8",
+      "contentSha256": "b98dcffa07bc6a3149e66eaef1f257abe277ce3a752b19811c70016550ede5e6",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1699,9 +1928,9 @@
           "datePublished": "2026-11-17",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, założyciel i główny specjalista techniczny"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specjalista ds. cyfrowego rozwoju biznesu, widoczności w wyszukiwarkach i promocji w systemach AI."
           }
         },
         {
@@ -1749,7 +1978,7 @@
         "ru": "https://ltsmarket.pl/ru/",
         "x-default": "https://ltsmarket.pl/"
       },
-      "contentSha256": "9389b5217aaaa73fdbb6623180ea2720343dd8cf75d92cd6c420bc182930884d",
+      "contentSha256": "5dfe1498faecbde42b59f4aafa9433e61408bf66846cf323f0e3ba60ca235a62",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1873,7 +2102,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/",
         "x-default": "https://ltsmarket.pl/blog/"
       },
-      "contentSha256": "4be2f9a27f981dc3805aeeebdbf839d19baa920c7191f76701ddaeed780bf99c",
+      "contentSha256": "db83a070b601d6e5d0c230f56391fcafff4cc08cdecfbac77e504ffb428f77d5",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -1892,6 +2121,11 @@
           "blogPost": [
             {
               "@type": "BlogPosting",
+              "headline": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+              "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/"
+            },
+            {
+              "@type": "BlogPosting",
               "headline": "Lasers for Scar Treatment: Technologies, Devices and Equipment Selection",
               "url": "https://ltsmarket.pl/en/blog/lasers-for-scar-treatment/"
             },
@@ -1904,11 +2138,6 @@
               "@type": "BlogPosting",
               "headline": "How to Open an Aesthetic Beauty Business in Poland in 2027",
               "url": "https://ltsmarket.pl/en/blog/how-to-open-a-beauty-clinic-in-poland/"
-            },
-            {
-              "@type": "BlogPosting",
-              "headline": "How to Buy a Used Hair Removal Laser Without Getting Scammed: Shot Counters, Counterfeits and Hidden Faults",
-              "url": "https://ltsmarket.pl/en/blog/how-to-buy-a-used-hair-removal-laser-safely/"
             }
           ]
         },
@@ -2022,7 +2251,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-w-epilacji-laserowej/"
       },
-      "contentSha256": "b560021f1e886aac5f763da4981c7007f89e39424d1d3b9ccdf381db99263a92",
+      "contentSha256": "13d42f060fa6e3b24ccf28e5bb3289f2be8b11cf207b43b672a4f3ce05ac9913",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2045,9 +2274,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2083,6 +2312,230 @@
       ]
     },
     {
+      "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+      "markdownUrl": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/index.md",
+      "language": "en",
+      "type": "articles",
+      "title": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+      "description": "Discover how the integrated AI, dermatoscope and client CRM in the LUMOS diode laser can simplify workflows and help beauty professionals save time.",
+      "languageAlternates": {
+        "pl": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+        "en": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+        "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+        "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/"
+      },
+      "contentSha256": "ed5ab7f355931c99d5311388570bafb5b8254eb1adc1a95e0f9e960a6caebf74",
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/#article",
+          "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+          "name": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+          "description": "Discover how the integrated AI, dermatoscope and client CRM in the LUMOS diode laser can simplify workflows and help beauty professionals save time.",
+          "inLanguage": "en",
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://ltsmarket.pl/#organization",
+            "name": "LTS Market",
+            "url": "https://ltsmarket.pl/"
+          },
+          "headline": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+          "mainEntityOfPage": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+          "articleSection": "Technology and equipment",
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "Artificial Intelligence"
+            },
+            {
+              "@type": "Thing",
+              "name": "Dermatoscopy"
+            },
+            {
+              "@type": "Thing",
+              "name": "Diode Laser"
+            },
+            {
+              "@type": "Thing",
+              "name": "Laser Hair Removal"
+            },
+            {
+              "@type": "Thing",
+              "name": "CRM"
+            },
+            {
+              "@id": "https://ltsmarket.pl/en/new/lumos/#product"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Organization",
+              "name": "VELORA Studio",
+              "url": "https://velora-studio.pl/"
+            },
+            {
+              "@type": "Organization",
+              "name": "Laser Tech Service",
+              "url": "https://lasertechservice.pl/"
+            },
+            {
+              "@type": "Country",
+              "name": "Poland"
+            },
+            {
+              "@type": "City",
+              "name": "Wrocław"
+            }
+          ],
+          "citation": {
+            "@type": "BlogPosting",
+            "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+          },
+          "hasPart": [
+            {
+              "@type": "CreativeWork",
+              "name": "One minute in practice: the VELORA Studio demonstration",
+              "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/#section-4",
+              "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+              "description": "Result of the specific VELORA Studio demonstration: approximately 60 seconds from imaging to applying recommended settings."
+            },
+            {
+              "@type": "CreativeWork",
+              "name": "How much working time could a salon recover?",
+              "url": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/#section-5",
+              "description": "These figures represent an illustrative business model, not measured time savings achieved by LUMOS."
+            }
+          ],
+          "image": "https://ltsmarket.pl/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+          "dateModified": "2026-12-08",
+          "datePublished": "2026-12-08",
+          "author": {
+            "@type": "Person",
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Home",
+              "item": {
+                "@id": "https://ltsmarket.pl/en/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "LTS Market Blog",
+              "item": {
+                "@id": "https://ltsmarket.pl/en/blog/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Artificial intelligence in laser hair removal: how LUMOS is changing everyday salon operations",
+              "item": {
+                "@id": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Does the LUMOS diode laser have integrated AI?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. LUMOS incorporates AI-assisted skin and hair image analysis and a function that recommends device settings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "How long does the AI analysis take?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "During the VELORA Studio demonstration, imaging, analysis and application of the recommended settings took approximately one minute."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does AI reduce the duration of the entire treatment?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can streamline preliminary assessment and device configuration. Total treatment duration depends on several individual factors."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can the operator adjust AI-recommended settings?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The trained specialist remains responsible for the final settings."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does LUMOS support electronic client records?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. The device supports electronic documentation and storage of dermatoscopic images."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Can AI help train new employees?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "It can support familiarisation with the device interface and workflow but does not replace professional training."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does AI guarantee treatment safety and effectiveness?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "No. Safety and effectiveness also depend on client assessment, settings, operator expertise and the technical condition of the equipment."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Does LUMOS require regular maintenance?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. AI functionality does not remove the need for maintenance according to manufacturer recommendations."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Is LUMOS available through leasing?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Yes. LTS Market offers leasing options for new equipment, subject to applicable financing terms."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Where can I buy the LUMOS AI diode laser?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "LUMOS is available from LTS Market in Poland."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "url": "https://ltsmarket.pl/en/blog/body-contouring-cavitation-rf/",
       "markdownUrl": "https://ltsmarket.pl/en/blog/body-contouring-cavitation-rf/index.md",
       "language": "en",
@@ -2095,7 +2548,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/modelirovanie-figury-kavitaciya-rf/",
         "x-default": "https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitacja-rf/"
       },
-      "contentSha256": "e08d92755a134ea8285640dc127b6c514ae244d37c8ffa4bebcc5ce5af885033",
+      "contentSha256": "7bf4218607e5a0cd363e997fb43dc6d6e9112278bcbd8391564bf2eac60fe486",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2115,11 +2568,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/en/blog/body-contouring-cavitation-rf/",
           "image": "https://ltsmarket.pl/assets/img/blog/rf-article.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2167,7 +2621,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/dermatoskop-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/dermatoskop-w-epilacji-laserowej/"
       },
-      "contentSha256": "9341f92cc62126b772ebd208b01b333304b63927cb95b55401af0bc47a0386e3",
+      "contentSha256": "b6577b32295aab601b6092888d86b0df3c2694e711814c4f3d47cd133f23f585",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2190,9 +2644,9 @@
           "datePublished": "2026-11-20",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2240,7 +2694,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-ice-flow-fac/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-ice-flow-fac/"
       },
-      "contentSha256": "077f5a76eeed712ba6d9914f4686bd0c16e1ad805f1f3cb6457d67f09d726168",
+      "contentSha256": "449e5da1d4155eaef846aa3fe50930ee301d576e516262f2bac0766195c3fbdc",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2263,9 +2717,9 @@
           "datePublished": "2026-11-19",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2313,7 +2767,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyatsii-bez-riska/",
         "x-default": "https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-depilacji-bez-ryzyka/"
       },
-      "contentSha256": "4c556c0cd80292fcba93215946cf8fcc4d75e7033a2bda4598526890e43e3535",
+      "contentSha256": "506cd8bbb80bfad6ecc4fbb46adfc793551a8e95f7c2f64efb11954aed6c3240",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2347,9 +2801,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2397,7 +2851,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/",
         "x-default": "https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/"
       },
-      "contentSha256": "2f2efcc6b80c4b26d0fa516d1915e777962ea306951e2e2fee0d1067ac120c01",
+      "contentSha256": "a6c0fbdb0e5d707cb7e858d2804fce6c86b18522442b63656fa628d09c6e3149",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2430,9 +2884,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Oleksandr Padalko",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "Client Manager"
           }
         },
         {
@@ -2582,7 +3036,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyaciya-kak-biznes/",
         "x-default": "https://ltsmarket.pl/blog/depilacja-laserowa-jako-biznes/"
       },
-      "contentSha256": "d831703a2d201224d759b03501d313246b5f6d385b2003b885197fbf7f952378",
+      "contentSha256": "abdf9fc9e74ac5b9e645f4570b31f92629c2ccf130e05e2407c14bfb7b056847",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2602,11 +3056,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/en/blog/laser-hair-removal-business/",
           "image": "https://ltsmarket.pl/assets/img/hero-lts-market.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Oleksandr Padalko",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "Client Manager"
           }
         },
         {
@@ -2654,7 +3109,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury/",
         "x-default": "https://ltsmarket.pl/blog/epilacja-laserowa-ipl-bbl-zabiegi-laczone/"
       },
-      "contentSha256": "3dd3074537e14cfd22f50bff2b4f9369e87bf0dda59ca9a60461288ee39cb01f",
+      "contentSha256": "a633b75792100843358760b751dd54742e57463269123296e37320253eedce00",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2677,9 +3132,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2727,7 +3182,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-optika-fac-okhlazhdenie/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodzenie-epilacja/"
       },
-      "contentSha256": "b2052dd201618393421692cced9f958e86dbf11e45618750a1e141b25dc9ae61",
+      "contentSha256": "7dd896b7394275a0b393a304320cd4d33eb8951eb4679bb9083461dc09f1fb34",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2750,9 +3205,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -2800,7 +3255,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazery-dlya-korrektsii-rubtsov/",
         "x-default": "https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/"
       },
-      "contentSha256": "499e73cf543b1b77f8beeb67dbc91e313d14e97996081da71eafc4459e479379",
+      "contentSha256": "606a434c20ffe05178ebb0b9055eea5a2bcf4742bb542b0fcca1dc11d82424da",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -2883,9 +3338,10 @@
           "dateModified": "2026-12-03",
           "datePublished": "2026-12-03",
           "author": {
-            "@type": "Organization",
-            "name": "LTS Market",
-            "url": "https://ltsmarket.pl/"
+            "@type": "Person",
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -3011,7 +3467,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/",
         "x-default": "https://ltsmarket.pl/blog/lumos-nowoczesny-laser-diodowy-dla-salonu/"
       },
-      "contentSha256": "7fe0b7a814a61d9462424e583689092b3c1e5135dd54bb1f5a8a0e52b4fae7f5",
+      "contentSha256": "c3781e39ef15650e6284dd315180f09e20dc198517be9fa57ed0bc7da18b2c3f",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -3031,11 +3487,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/en/blog/lumos-modern-diode-laser-for-salons/",
           "image": "https://ltsmarket.pl/assets/img/lumos/lumos-front-800.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Sofiia Shcherbakova",
-            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
-            "jobTitle": "Client Manager"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -3083,7 +3540,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/mnogovolnovye-lazery-dlya-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/lasery-wielofalowe-do-epilacji/"
       },
-      "contentSha256": "37bcddc2fdf772b6ce3488893c320841a177b758348a7c054cff866ee0ccbfa6",
+      "contentSha256": "75e92edeee462501d722a19f0a31778422bfcf2988f20b9152fbd65112976fa2",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -3106,9 +3563,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -3156,7 +3613,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/bezopasnoe-udalenie-tatu-lazer-nd-yag/",
         "x-default": "https://ltsmarket.pl/blog/bezpieczne-usuwanie-tatuazu-laser-nd-yag/"
       },
-      "contentSha256": "f095cf64cd061c740d8648eac9dc20e5b7038dc07d2d2f4f6c0c140820a99037",
+      "contentSha256": "8c926469a33b460f2daa85dd962939766caae4118f97a9736de814150468dade",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -3176,11 +3633,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/en/blog/safe-tattoo-removal-nd-yag-laser/",
           "image": "https://ltsmarket.pl/assets/img/blog/ndyg-tatoo-article-clean.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -3301,7 +3759,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/pokupka-bu-lazera-diagnostika/",
         "x-default": "https://ltsmarket.pl/blog/zakup-uzywanego-lasera-diagnostyka/"
       },
-      "contentSha256": "376c57f8c8757e664dba59d5d79b1e0dadeef8d5c1ce71799ee83aeedd1a106b",
+      "contentSha256": "992ab1aaae0c3a96d2d590d562beef5e112423403c42e6f627cbbbfc628ad053",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -3324,9 +3782,9 @@
           "datePublished": "2026-11-17",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, founder and lead technical specialist"
+            "name": "Oleksandr Padalko",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Specialist in digital business development, search visibility and AI search optimization."
           }
         },
         {
@@ -3374,7 +3832,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/velora-studio-vrotslav-lazer-lumos/",
         "x-default": "https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/"
       },
-      "contentSha256": "70398c14cf21ae6192b3b5c5c5a1442f9b24120a5f1a6dc4a0964892720495d8",
+      "contentSha256": "73c22b4541c94393e656f447888a336ddd3ed84a2b99cea75b34c8c8e02b83b6",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6359,7 +6817,7 @@
         "ru": "https://ltsmarket.pl/ru/",
         "x-default": "https://ltsmarket.pl/"
       },
-      "contentSha256": "2854e249d8f604b48f34762b1d5b06a96c585c6b238ddaaa8f2af923ab7c1d53",
+      "contentSha256": "b8fc761da67470d74b59bee0736de77109fdc61070d0c9aa9ac0c239d4013159",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6483,7 +6941,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/",
         "x-default": "https://ltsmarket.pl/blog/"
       },
-      "contentSha256": "290cc44d4729d713a1e5148d9f5af6f4eb718a7d6975e637ca038441da9429c9",
+      "contentSha256": "6a809cf9594e0a4a442d9d8aca714fc3440b395a4302d8833fef86d02ea334ad",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6502,6 +6960,11 @@
           "blogPost": [
             {
               "@type": "BlogPosting",
+              "headline": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+              "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/"
+            },
+            {
+              "@type": "BlogPosting",
               "headline": "Лазеры для коррекции рубцов. Технологии, оборудование и выбор аппарата для клиники",
               "url": "https://ltsmarket.pl/ru/blog/lazery-dlya-korrektsii-rubtsov/"
             },
@@ -6514,11 +6977,6 @@
               "@type": "BlogPosting",
               "headline": "Как открыть кабинет аппаратной косметологии в Польше в 2027 году?",
               "url": "https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/"
-            },
-            {
-              "@type": "BlogPosting",
-              "headline": "Как купить б/у лазер для эпиляции и не стать жертвой обмана: скрученные счётчики, подделки и скрытые неисправности",
-              "url": "https://ltsmarket.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyatsii-bez-riska/"
             }
           ]
         },
@@ -6632,7 +7090,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/bezopasnoe-udalenie-tatu-lazer-nd-yag/",
         "x-default": "https://ltsmarket.pl/blog/bezpieczne-usuwanie-tatuazu-laser-nd-yag/"
       },
-      "contentSha256": "8bb3e87985399ecfa9d06c0c4238afa0caf7c7faddf9760be04b417758fc2d41",
+      "contentSha256": "522948b03a36c6e09a4eaac1f8f97ca6c9dc6e5e06ab92645ba2bc0f15fe5f05",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6652,11 +7110,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/ru/blog/bezopasnoe-udalenie-tatu-lazer-nd-yag/",
           "image": "https://ltsmarket.pl/assets/img/blog/ndyg-tatoo-article-clean.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -6704,7 +7163,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/dermatoskop-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/dermatoskop-w-epilacji-laserowej/"
       },
-      "contentSha256": "c5184153b7abfd4c1c488a24e25035be8b12c17528889aeb0a1483c7b024bff3",
+      "contentSha256": "26faaa04d253803d8fd4949d5a7e417e3c8e9bee0bce16daf19c0929455a07af",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6727,9 +7186,9 @@
           "datePublished": "2026-11-20",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -6765,6 +7224,230 @@
       ]
     },
     {
+      "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+      "markdownUrl": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/index.md",
+      "language": "ru",
+      "type": "articles",
+      "title": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+      "description": "Как искусственный интеллект в лазере LUMOS упрощает работу мастеров лазерной эпиляции. Дерматоскоп, подбор параметров, CRM и экономия рабочего времени.",
+      "languageAlternates": {
+        "pl": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/",
+        "en": "https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/",
+        "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+        "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/"
+      },
+      "contentSha256": "ef4741915e5a84f363674a2e833e356d8160613e6a7e28b7c4c35cc437bf66f0",
+      "structuredData": [
+        {
+          "@context": "https://schema.org",
+          "@type": "BlogPosting",
+          "@id": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/#article",
+          "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+          "name": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+          "description": "Как искусственный интеллект в лазере LUMOS упрощает работу мастеров лазерной эпиляции. Дерматоскоп, подбор параметров, CRM и экономия рабочего времени.",
+          "inLanguage": "ru",
+          "publisher": {
+            "@type": "Organization",
+            "@id": "https://ltsmarket.pl/#organization",
+            "name": "LTS Market",
+            "url": "https://ltsmarket.pl/"
+          },
+          "headline": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+          "mainEntityOfPage": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/",
+          "articleSection": "Технологии и оборудование",
+          "about": [
+            {
+              "@type": "Thing",
+              "name": "Artificial Intelligence"
+            },
+            {
+              "@type": "Thing",
+              "name": "Dermatoscopy"
+            },
+            {
+              "@type": "Thing",
+              "name": "Diode Laser"
+            },
+            {
+              "@type": "Thing",
+              "name": "Laser Hair Removal"
+            },
+            {
+              "@type": "Thing",
+              "name": "CRM"
+            },
+            {
+              "@id": "https://ltsmarket.pl/ru/novye/lumos/#product"
+            }
+          ],
+          "mentions": [
+            {
+              "@type": "Organization",
+              "name": "VELORA Studio",
+              "url": "https://velora-studio.pl/"
+            },
+            {
+              "@type": "Organization",
+              "name": "Laser Tech Service",
+              "url": "https://lasertechservice.pl/"
+            },
+            {
+              "@type": "Country",
+              "name": "Poland"
+            },
+            {
+              "@type": "City",
+              "name": "Wrocław"
+            }
+          ],
+          "citation": {
+            "@type": "BlogPosting",
+            "url": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/"
+          },
+          "hasPart": [
+            {
+              "@type": "CreativeWork",
+              "name": "Практический пример: одна минута в VELORA Studio",
+              "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/#section-4",
+              "citation": "https://velora-studio.pl/blog/depilacja-laserowa-ai-lumos/",
+              "description": "Результат конкретного теста VELORA Studio: около 60 секунд от получения изображения до применения рекомендованных настроек."
+            },
+            {
+              "@type": "CreativeWork",
+              "name": "Сколько рабочего времени может сэкономить салон?",
+              "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/#section-5",
+              "description": "Эти расчёты являются условной экономической моделью, а не измеренными показателями экономии времени аппарата LUMOS."
+            }
+          ],
+          "image": "https://ltsmarket.pl/assets/img/blog/lumos-ai/lumos-dermatoscope-skin-hair-analysis.webp",
+          "dateModified": "2026-12-08",
+          "datePublished": "2026-12-08",
+          "author": {
+            "@type": "Person",
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
+          }
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "BreadcrumbList",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Главная",
+              "item": {
+                "@id": "https://ltsmarket.pl/ru/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Блог LTS Market",
+              "item": {
+                "@id": "https://ltsmarket.pl/ru/blog/"
+              }
+            },
+            {
+              "@type": "ListItem",
+              "position": 3,
+              "name": "Искусственный интеллект в лазерной эпиляции: как LUMOS меняет повседневную работу салонов красоты",
+              "item": {
+                "@id": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/"
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://schema.org",
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "Есть ли в лазере LUMOS искусственный интеллект?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. Аппарат оснащён системой анализа изображения кожи и волос с использованием ИИ и функцией рекомендации параметров."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Сколько времени занимает анализ?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "В практическом тесте VELORA Studio получение изображения, анализ и применение рекомендаций заняли около одной минуты."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Сокращает ли ИИ продолжительность всей процедуры?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "ИИ может ускорять анализ и настройку оборудования. Продолжительность всей процедуры зависит от индивидуальных обстоятельств."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Может ли мастер изменить предложенные настройки?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. Окончательное решение о параметрах принимает подготовленный специалист."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Есть ли в LUMOS электронная карточка клиента?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. Аппарат позволяет вести электронную документацию и сохранять дерматоскопические изображения."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Помогает ли ИИ обучать новых сотрудников?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Система может облегчать освоение интерфейса, но не заменяет профессионального обучения."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Гарантирует ли ИИ безопасность и эффективность?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Нет. Безопасность и эффективность зависят также от квалификации клиента, настроек, опыта мастера и технического состояния аппарата."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Нужно ли обслуживать лазер LUMOS?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. Регулярное техническое обслуживание необходимо независимо от наличия искусственного интеллекта."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Можно ли приобрести LUMOS в лизинг?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Да. LTS Market предлагает финансирование новых аппаратов на условиях лизинга."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "Где купить диодный лазер LUMOS с искусственным интеллектом?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Аппарат представлен в ассортименте LTS Market в Польше."
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
       "url": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/",
       "markdownUrl": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/index.md",
       "language": "ru",
@@ -6777,7 +7460,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/sztuczna-inteligencja-w-epilacji-laserowej/"
       },
-      "contentSha256": "99a72da5500b086a0316d0bdb72541fd4fe8a8fdbd34873192c020aa50c00d09",
+      "contentSha256": "c122c1590461148ffe70a4907a062afbedbdbc2da7f77a3f0d6a1e32f7310a34",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6800,9 +7483,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -6850,7 +7533,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-kupit-bu-lazer-dlya-epilyatsii-bez-riska/",
         "x-default": "https://ltsmarket.pl/blog/jak-kupic-uzywany-laser-do-depilacji-bez-ryzyka/"
       },
-      "contentSha256": "a863b1301711fe5aa6800b3c61d785c6b7ea1615a809241217620e397e753d98",
+      "contentSha256": "c2bb2846db7eb84fe8a30a54f3ad6e22466bf57a239d392303f2b2d768413810",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6884,9 +7567,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -6934,7 +7617,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/",
         "x-default": "https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/"
       },
-      "contentSha256": "46a2598e55d07a71b3cf9821a28512feace8e3b3bf95034f8456981d24020d9e",
+      "contentSha256": "71abcb4ef1052598666d427a48a67e75bd5d3ef4a45fbede017986e91d6134bd",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -6967,9 +7650,9 @@
           "datePublished": "2026-11-26",
           "author": {
             "@type": "Person",
-            "name": "Александр Падалко",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "менеджер по работе с клиентами"
           }
         },
         {
@@ -7119,7 +7802,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyaciya-kak-biznes/",
         "x-default": "https://ltsmarket.pl/blog/depilacja-laserowa-jako-biznes/"
       },
-      "contentSha256": "841d0c61b7f8ad53c35a5514dba40d7251bc3fad6290c745c67a2ee84efb95b5",
+      "contentSha256": "d8e54c6337ac6d05b6475e6b92167b7c2aaefe711ad9b2a5fdfab7494c3f64d6",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7139,11 +7822,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/ru/blog/lazernaya-epilyaciya-kak-biznes/",
           "image": "https://ltsmarket.pl/assets/img/hero-lts-market.jpg",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Александр Падалко",
-            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
-            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
+            "name": "Sofiia Shcherbakova",
+            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
+            "jobTitle": "менеджер по работе с клиентами"
           }
         },
         {
@@ -7191,7 +7875,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazernaya-epilyatsiya-ipl-bbl-kombinirovannye-protsedury/",
         "x-default": "https://ltsmarket.pl/blog/epilacja-laserowa-ipl-bbl-zabiegi-laczone/"
       },
-      "contentSha256": "dbfca1fd19c89cff5462d016d2dda15baa9982e5467053fbb0d1eed5b96422b8",
+      "contentSha256": "f4ccbaf05cf239a0e48f61b01fa057f399cd963c1016ae48ca5d0307e7496161",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7214,9 +7898,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7264,7 +7948,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lazery-dlya-korrektsii-rubtsov/",
         "x-default": "https://ltsmarket.pl/blog/lasery-do-redukcji-blizn/"
       },
-      "contentSha256": "c324643846106b8a5db0013ef4c2ee18ebc558d7175316c5ab6b7975e42bd3f8",
+      "contentSha256": "2c7aee25b571f6a094dec988abbd7cc50216e120398b4154005847e06eac8657",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7347,9 +8031,10 @@
           "dateModified": "2026-12-03",
           "datePublished": "2026-12-03",
           "author": {
-            "@type": "Organization",
-            "name": "LTS Market",
-            "url": "https://ltsmarket.pl/"
+            "@type": "Person",
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7475,7 +8160,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/",
         "x-default": "https://ltsmarket.pl/blog/lumos-nowoczesny-laser-diodowy-dla-salonu/"
       },
-      "contentSha256": "336a2e29cf83a16c46d0f1ef7c23e1cf0f40b212a3f0772ff7331e161cf6ce6a",
+      "contentSha256": "a02dca5d59c07e0dece2148085db6c8e762d3b7b13dcc5f9ca0acccfd256cc0c",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7495,11 +8180,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/ru/blog/lumos-sovremennyy-diodnyy-lazer-dlya-salona/",
           "image": "https://ltsmarket.pl/assets/img/lumos/lumos-front-800.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Sofiia Shcherbakova",
-            "@id": "https://ltsmarket.pl/#author-sofiia-shcherbakova",
-            "jobTitle": "менеджер по работе с клиентами"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7547,7 +8233,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/mnogovolnovye-lazery-dlya-epilyatsii/",
         "x-default": "https://ltsmarket.pl/blog/lasery-wielofalowe-do-epilacji/"
       },
-      "contentSha256": "be3ea73581caa6512ac19c1b0b348400b026e8b62b17977e0859170424a30af1",
+      "contentSha256": "5cbea83935e21f2dae2cf48ffa6e638814258f360f25994ea620656f1c826156",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7570,9 +8256,9 @@
           "datePublished": "2026-11-24",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7620,7 +8306,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/modelirovanie-figury-kavitaciya-rf/",
         "x-default": "https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitacja-rf/"
       },
-      "contentSha256": "b8acf952e1d26b11f0a8da8341359c31bcbe07187c58595baf7b72599d90bf2a",
+      "contentSha256": "a45016d64bc03d43f1a0e69f812a33dbc278307f837223ff87a79e584a50e287",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7640,11 +8326,12 @@
           "mainEntityOfPage": "https://ltsmarket.pl/ru/blog/modelirovanie-figury-kavitaciya-rf/",
           "image": "https://ltsmarket.pl/assets/img/blog/rf-article.webp",
           "dateModified": "2026-11-26",
+          "datePublished": "2026-09-18",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7692,7 +8379,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-ice-flow-fac/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-ice-flow-fac/"
       },
-      "contentSha256": "c97c6c24cd2ed5a52ef399fd5615c2ab4b1ce6070fe7ac3cec78c30d303c5e95",
+      "contentSha256": "d8bc2a356b3b2adea8f7183258eea3d7636be8e5a61a691bf3015d119da64b0b",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7715,9 +8402,9 @@
           "datePublished": "2026-11-19",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7765,7 +8452,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/moshchnost-lazera-optika-fac-okhlazhdenie/",
         "x-default": "https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodzenie-epilacja/"
       },
-      "contentSha256": "a4a0a45e015bd3ddaddc60bb1ca47565bcd4f70530432334680194a52b011570",
+      "contentSha256": "bce3b78b0f1cf7b1734ffa8277681b15224c6ba21085f9a21231282a98d4b244",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7788,9 +8475,9 @@
           "datePublished": "2026-11-25",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7838,7 +8525,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/pokupka-bu-lazera-diagnostika/",
         "x-default": "https://ltsmarket.pl/blog/zakup-uzywanego-lasera-diagnostyka/"
       },
-      "contentSha256": "12258d306585f8a2ddae4066d6c03d159d2384b56ce0a46829f81f9f4c797963",
+      "contentSha256": "8983d92f932812480aef68a22412e5888eb2e3214a4c0229b31d4fd9ea091540",
       "structuredData": [
         {
           "@context": "https://schema.org",
@@ -7861,9 +8548,9 @@
           "datePublished": "2026-11-17",
           "author": {
             "@type": "Person",
-            "name": "Dmytro Zaitsev",
-            "@id": "https://ltsmarket.pl/#author-dmytro-zaitsev",
-            "jobTitle": "CEO, основатель и главный технический специалист"
+            "name": "Александр Падалко",
+            "@id": "https://ltsmarket.pl/#author-oleksandr-padalko",
+            "jobTitle": "Специалист по цифровому развитию бизнеса, поисковой видимости и продвижению в AI-системах."
           }
         },
         {
@@ -7984,7 +8671,7 @@
         "ru": "https://ltsmarket.pl/ru/blog/velora-studio-vrotslav-lazer-lumos/",
         "x-default": "https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/"
       },
-      "contentSha256": "7d6164d39df2e5befc9a9979cde4e242520f52f7b64e91830a3adb9a7e817fd6",
+      "contentSha256": "e9fd0117939373d0777bfbd5e9f80724d888a07d5391b6e1566f4b4510f24d9a",
       "structuredData": [
         {
           "@context": "https://schema.org",

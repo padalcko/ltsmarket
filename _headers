@@ -76,6 +76,11 @@
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/blog/modelowanie-sylwetki-kawitacja-rf/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
+/blog/sztuczna-inteligencja-laser-diodowy-lumos/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
 /blog/sztuczna-inteligencja-w-epilacji-laserowej/index.md
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
@@ -115,6 +120,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/en/blog/artificial-intelligence-in-laser-hair-removal/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
+/en/blog/artificial-intelligence-lumos-diode-laser/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
 /en/blog/body-contouring-cavitation-rf/index.md
   Content-Type: text/markdown; charset=utf-8
@@ -330,6 +340,11 @@
   Content-Type: text/markdown; charset=utf-8
   X-Content-Type-Options: nosniff
   Link: <https://ltsmarket.pl/ru/blog/dermatoskop-v-lazernoy-epilyatsii/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
+
+/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/index.md
+  Content-Type: text/markdown; charset=utf-8
+  X-Content-Type-Options: nosniff
+  Link: <https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/>; rel="canonical", <https://ltsmarket.pl/llms.txt>; rel="describedby"
 
 /ru/blog/iskusstvennyy-intellekt-v-lazernoy-epilyatsii/index.md
   Content-Type: text/markdown; charset=utf-8

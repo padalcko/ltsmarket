@@ -28,13 +28,9 @@
 
 ![Кабинет лазерной эпиляции VELORA с аппаратом LUMOS](https://ltsmarket.pl/assets/img/blog/velora-studio-lumos.webp)
 
-
 ![Интерьер процедурного кабинета VELORA Studio](https://ltsmarket.pl/assets/img/blog/velora-studio-treatment-room.webp)
 
-
 ![Зона ожидания VELORA Studio во Вроцлаве](https://ltsmarket.pl/assets/img/blog/velora-studio-reception.webp)
-
-
 
 ## VELORA Studio. Философия, которая нам близка
 

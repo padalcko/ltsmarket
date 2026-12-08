@@ -10,7 +10,7 @@ Other languages: [Polski](https://ltsmarket.pl/blog/moc-lasera-optyka-fac-chlodz
 
 LTS Market Blog
 
-25.11.2026 · Dmytro Zaitsev — CEO, founder and lead technical specialist
+25.11.2026 · Oleksandr Padalko — Specialist in digital business development, search visibility and AI search optimization.
 
 *The future of laser hair removal: technology, effectiveness and safety. Part 4.*
 
