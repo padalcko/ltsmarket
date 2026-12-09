@@ -222,6 +222,12 @@ Treatment room with a Lumos laser
 
 ## Latest articles
 
+Business and aesthetic equipment09.12.2026Oleksandr Padalko
+
+### [How to Choose a Cosmetic Laser Equipment Distributor](https://ltsmarket.pl/en/blog/how-to-choose-a-cosmetic-laser-equipment-distributor/)
+
+The purchase price is only the beginning. Discover how servicing, warranties, training and ownership costs affect the profitability of your aesthetic business.
+
 Technology and equipment08.12.2026Oleksandr Padalko
 
 ### [Artificial intelligence in the LUMOS laser](https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/)
@@ -239,12 +245,6 @@ LTS Market Blog01.12.2026LTS Market Team
 ### [VELORA Studio chooses LUMOS](https://ltsmarket.pl/en/blog/velora-studio-wroclaw-chooses-lumos/)
 
 Congratulations to VELORA Studio in Wrocław on their new LUMOS diode laser. Advanced technology, professional expertise and shared values.
-
-LTS Market Blog26.11.2026Sofiia Shcherbakova
-
-### [How to Open a Beauty Clinic in Poland in 2027](https://ltsmarket.pl/en/blog/how-to-open-a-beauty-clinic-in-poland/)
-
-A practical guide to starting a beauty business in Poland, including regulations, startup costs, financing options and interactive profitability calculators.
 
 ## Frequently asked questions
 

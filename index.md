@@ -222,6 +222,12 @@ Gabinet wyposażony w laser Lumos
 
 ## Najnowsze artykuły
 
+Biznes i urządzenia kosmetyczne09.12.2026Oleksandr Padalko
+
+### [Jak wybrać dostawcę urządzeń kosmetycznych?](https://ltsmarket.pl/blog/jak-wybrac-dostawce-urzadzen-kosmetycznych/)
+
+Cena lasera to dopiero początek. Sprawdź, dlaczego serwis, gwarancja, szkolenie i całkowite koszty eksploatacji mają znaczenie dla rentowności gabinetu.
+
 Technologie i wyposażenie08.12.2026Oleksandr Padalko
 
 ### [Sztuczna inteligencja w laserze LUMOS](https://ltsmarket.pl/blog/sztuczna-inteligencja-laser-diodowy-lumos/)
@@ -239,12 +245,6 @@ Blog LTS Market01.12.2026Zespół LTS Market
 ### [VELORA Studio wybiera LUMOS](https://ltsmarket.pl/blog/velora-studio-wroclaw-laser-lumos/)
 
 Gratulujemy zespołowi VELORA Studio z Wrocławia zakupu lasera LUMOS. Nowoczesna technologia, doświadczenie i wspólne wartości.
-
-Blog LTS Market26.11.2026Sofiia Shcherbakova
-
-### [Jak otworzyć gabinet kosmetologiczny w Polsce w 2027 roku?](https://ltsmarket.pl/blog/jak-otworzyc-gabinet-kosmetologiczny-w-polsce/)
-
-Praktyczny poradnik otwarcia gabinetu kosmetologicznego w Polsce. Sprawdź koszty, wymagania, możliwości finansowania i oblicz rentowność własnego biznesu.
 
 ## Najczęściej zadawane pytania
 

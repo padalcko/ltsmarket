@@ -12,6 +12,12 @@ LTS Market
 
 Practical guides to beauty equipment, financing and running a salon in Poland.
 
+Business and aesthetic equipment2026-12-09Oleksandr Padalko
+
+## [How to Choose a Cosmetic Laser Equipment Distributor](https://ltsmarket.pl/en/blog/how-to-choose-a-cosmetic-laser-equipment-distributor/)
+
+The purchase price is only the beginning. Discover how servicing, warranties, training and ownership costs affect the profitability of your aesthetic business.
+
 Technology and equipment2026-12-08Oleksandr Padalko
 
 ## [Artificial intelligence in the LUMOS laser](https://ltsmarket.pl/en/blog/artificial-intelligence-lumos-diode-laser/)
@@ -29,9 +35,3 @@ Partnerships2026-12-01LTS Market Team
 ## [VELORA Studio chooses LUMOS](https://ltsmarket.pl/en/blog/velora-studio-wroclaw-chooses-lumos/)
 
 Congratulations to VELORA Studio in Wrocław on their new LUMOS diode laser. Advanced technology, professional expertise and shared values.
-
-Calculators2026-11-26Sofiia Shcherbakova
-
-## [How to Open an Aesthetic Beauty Business in Poland in 2027](https://ltsmarket.pl/en/blog/how-to-open-a-beauty-clinic-in-poland/)
-
-A practical guide to starting a beauty business in Poland, including regulations, startup costs, financing options and interactive profitability calculators.

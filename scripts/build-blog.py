@@ -221,6 +221,8 @@ def build(lang, article, page=1):
         byline = f'<p class="blog-card__date">{date_html}{escape(d.get("author_display", d["author"]))}{title_html}</p>' if d.get('author') else ''
         if d.get('date_display'):
             byline = f'<p class="blog-card__date">{escape(d["author"])} | <time datetime="{escape(d["date"], quote=True)}">{escape(d["date_display"])}</time></p>'
+        if d.get('byline_html'):
+            byline = f'<p class="blog-card__date">{d["byline_html"]}</p>'
         intro = f'<div class="blog-prose">{d["intro_html"]}</div>' if d.get('intro_html') else ''
         article_class='blog-article blog-article--partner' if d.get('partner_html') else 'blog-article'
         main=f'<article class="{article_class}"><header class="blog-heading"><p class="section-label">{d["blog"]}</p><h1>{escape(d["title"])}</h1>{byline}<p class="blog-lead">{d["lead"]}</p>{intro}</header>{"" if d.get("gallery_html") else image_tag(d)}{d.get("gallery_html", "")}{toc}<div class="blog-prose">{sections}</div>{cta}<a class="blog-back" href="{route(lang)}">← {d["back"]}</a></article>'

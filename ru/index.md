@@ -222,6 +222,12 @@ LTS Market
 
 ## Последние статьи
 
+Бизнес и косметологическое оборудование09.12.2026Александр Падалко
+
+### [Как выбрать поставщика косметологического оборудования?](https://ltsmarket.pl/ru/blog/kak-vybrat-postavshchika-kosmetologicheskogo-oborudovaniya/)
+
+Цена лазера — только начало. Узнайте, как сервис, гарантия, обучение и совокупные расходы влияют на рентабельность косметологического бизнеса.
+
 Технологии и оборудование08.12.2026Александр Падалко
 
 ### [Искусственный интеллект в лазере LUMOS](https://ltsmarket.pl/ru/blog/iskusstvennyy-intellekt-diodnyy-lazer-lumos/)
@@ -239,12 +245,6 @@ LTS Market
 ### [VELORA Studio выбирает LUMOS](https://ltsmarket.pl/ru/blog/velora-studio-vrotslav-lazer-lumos/)
 
 Поздравляем команду VELORA Studio из Вроцлава с приобретением лазера LUMOS. Современные технологии, опыт и общие ценности.
-
-Блог LTS Market26.11.2026Sofiia Shcherbakova
-
-### [Как открыть косметологический кабинет в Польше в 2027 году?](https://ltsmarket.pl/ru/blog/kak-otkryt-kosmetologicheskiy-kabinet-v-polshe/)
-
-Практическое руководство по открытию косметологического кабинета в Польше. Расходы, требования, финансирование и интерактивные калькуляторы.
 
 ## Часто задаваемые вопросы
 
